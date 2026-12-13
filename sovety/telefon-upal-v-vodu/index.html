@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Телефон упал в воду: что делать сразу | Мастер НОВА</title>
-<meta name="description" content="Телефон упал в воду: порядок действий по инструкциям Apple, Samsung и Google. Когда можно заряжать, почему не помогает рис и что делать после морской воды.">
+<meta name="description" content="Телефон упал в воду: порядок действий по инструкциям Apple, Samsung и Google. Когда можно заряжать, почему не помогает рис и когда нести в мастерскую.">
 <link rel="canonical" href="https://masternova.ru/sovety/telefon-upal-v-vodu/">
-<meta name="theme-color" content="#e9eef5">
+<meta name="theme-color" content="#F6F4EF">
 <script>
 // Тема до первой отрисовки: выбор пользователя из localStorage, иначе настройка устройства
 (function () {
@@ -15,12 +16,14 @@
   window.applyTheme = function (t) {
     d.setAttribute('data-theme', t);
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', t === 'dark' ? '#080b11' : '#e9eef5');
+    if (m) m.setAttribute('content', t === 'dark' ? '#14161A' : '#F6F4EF');
     var b = document.querySelector('[data-theme-toggle]');
-    if (b) b.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
+    if (b) {
+      b.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
+      b.setAttribute('aria-label', t === 'dark' ? 'Светлая тема' : 'Тёмная тема');
+    }
   };
   applyTheme(saved === 'dark' || saved === 'light' ? saved : (mq.matches ? 'dark' : 'light'));
-  // Пока посетитель сам не выбрал тему, следуем за устройством
   if (mq.addEventListener) mq.addEventListener('change', function (e) {
     var s = null; try { s = localStorage.getItem('theme'); } catch (x) {}
     if (!s) applyTheme(e.matches ? 'dark' : 'light');
@@ -33,11 +36,11 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/styles.css">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Мастер НОВА">
 <meta property="og:title" content="Телефон упал в воду: что делать сразу | Мастер НОВА">
-<meta property="og:description" content="Телефон упал в воду: порядок действий по инструкциям Apple, Samsung и Google. Когда можно заряжать, почему не помогает рис и что делать после морской воды.">
+<meta property="og:description" content="Телефон упал в воду: порядок действий по инструкциям Apple, Samsung и Google. Когда можно заряжать, почему не помогает рис и когда нести в мастерскую.">
 <meta property="og:url" content="https://masternova.ru/sovety/telefon-upal-v-vodu/">
 <meta property="og:image" content="https://masternova.ru/og.png">
 <meta property="og:image:alt" content="Мастер НОВА — ремонт телефонов в ТЦ «Меркурий», Липецк. 8 961 600-44-40.">
@@ -45,7 +48,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Телефон упал в воду: что делать сразу | Мастер НОВА">
-<meta name="twitter:description" content="Телефон упал в воду: порядок действий по инструкциям Apple, Samsung и Google. Когда можно заряжать, почему не помогает рис и что делать после морской воды.">
+<meta name="twitter:description" content="Телефон упал в воду: порядок действий по инструкциям Apple, Samsung и Google. Когда можно заряжать, почему не помогает рис и когда нести в мастерскую.">
 <meta name="twitter:image" content="https://masternova.ru/og.png">
 <meta name="twitter:image:alt" content="Мастер НОВА — ремонт телефонов в ТЦ «Меркурий», Липецк. 8 961 600-44-40.">
 <script type="application/ld+json">
@@ -53,17 +56,16 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "Article",
-   "headline": "Телефон упал в воду: что делать сразу",
-   "description": "Телефон упал в воду: порядок действий по инструкциям Apple, Samsung и Google. Когда можно заряжать, почему не помогает рис и что делать после морской воды.",
-   "datePublished": "2026-10-07",
-   "dateModified": "2026-10-11",
+   "@type": "WebPage",
+   "name": "Телефон упал в воду: что делать сразу",
+   "description": "Телефон упал в воду: порядок действий по инструкциям Apple, Samsung и Google. Когда можно заряжать, почему не помогает рис и когда нести в мастерскую.",
+   "url": "https://masternova.ru/sovety/telefon-upal-v-vodu/",
+   "image": "https://masternova.ru/og.png",
    "inLanguage": "ru",
-   "mainEntityOfPage": "https://masternova.ru/sovety/telefon-upal-v-vodu/",
-   "author": {
-    "@id": "https://masternova.ru/#business"
+   "isPartOf": {
+    "@id": "https://masternova.ru/#website"
    },
-   "publisher": {
+   "about": {
     "@id": "https://masternova.ru/#business"
    }
   },
@@ -81,7 +83,7 @@
    "url": "https://masternova.ru/",
    "telephone": "+79616004440",
    "image": "https://masternova.ru/og.png",
-   "logo": "https://masternova.ru/favicon.svg",
+   "logo": "https://masternova.ru/apple-touch-icon.png",
    "address": {
     "@type": "PostalAddress",
     "streetAddress": "площадь Победы, 1, ТЦ «Меркурий», цокольный этаж",
@@ -169,7 +171,7 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Советы",
+     "name": "Памятки",
      "item": "https://masternova.ru/sovety/"
     },
     {
@@ -185,93 +187,56 @@
 </script>
 </head>
 <body class="font-sans antialiased">
-<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-accent focus:text-white focus:px-4 focus:py-2 focus:rounded-box">К содержанию</a>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-accent focus:text-white focus:px-4 focus:py-2 focus:rounded-[10px]">К содержанию</a>
 
-<header class="sticky top-0 z-40 pt-2 md:pt-4">
-  <div class="wrap">
-    <div class="glass-blur rounded-[20px] flex h-14 md:h-15 items-center justify-between gap-4 pl-4 pr-1.5 md:pl-6 md:pr-2.5">
-      <a href="/" class="logo" aria-label="Мастер НОВА — на главную"><span class="sr-only">Мастер НОВА</span><span aria-hidden="true">Мастер НОВ<svg class="logo-a" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6 21.9 21.6H2.1Z" fill="none" stroke="currentColor" stroke-width="3.9" stroke-linejoin="round"/><path d="M7.3 15.5c1.6-2.2 3.2-3.2 4.7-3.2s3.1 1 4.7 3.2c-1.6 2.2-3.2 3.2-4.7 3.2s-3.1-1-4.7-3.2Z" fill="none" stroke="var(--accent-text)" stroke-width="1.6"/><circle cx="12" cy="15.5" r="1.6" fill="var(--accent-text)"/></svg></span></a>
-      <nav aria-label="Основное меню" class="hidden lg:block grow pl-4">
-        <ul class="flex items-center gap-6 text-[15px]">
-          <li><a class="nav-link" href="/zamena-ekrana/">Экран</a></li>
-          <li><a class="nav-link" href="/zamena-akkumulyatora/">Аккумулятор</a></li>
-          <li><a class="nav-link" href="/ne-zaryazhaetsya/">Не заряжается</a></li>
-          <li><a class="nav-link" href="/zabyli-parol/">Забыли пароль</a></li>
-          <li><a class="nav-link" href="/sovety/">Советы</a></li>
-          <li><a class="nav-link" href="/#kak-nayti">Как найти</a></li>
-        </ul>
-      </nav>
-      <div class="flex items-center gap-1 md:gap-2">
-        <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-label="Тёмная тема" aria-pressed="false"><svg class="i-moon size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+<header class="site-header sticky top-0 z-40">
+  <div class="wrap flex h-16 items-center justify-between gap-4">
+    <a href="/" class="logo" aria-label="Мастер НОВА — на главную"><span class="sr-only">Мастер НОВА</span><span aria-hidden="true">Мастер НОВ<svg class="logo-a" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6 21.9 21.6H2.1Z" fill="none" stroke="currentColor" stroke-width="3.9" stroke-linejoin="round"/><path d="M7.3 15.5c1.6-2.2 3.2-3.2 4.7-3.2s3.1 1 4.7 3.2c-1.6 2.2-3.2 3.2-4.7 3.2s-3.1-1-4.7-3.2Z" fill="none" stroke="var(--accent-text)" stroke-width="1.6"/><circle cx="12" cy="15.5" r="1.6" fill="var(--accent-text)"/></svg></span></a>
+    <nav aria-label="Основное меню" class="hidden lg:block grow pl-6">
+      <ul class="flex items-center gap-1 text-sm">
+        <li><a class="nav-link" href="/zamena-ekrana/">Экран</a></li><li><a class="nav-link" href="/zamena-akkumulyatora/">Аккумулятор</a></li><li><a class="nav-link" href="/ne-zaryazhaetsya/">Не заряжается</a></li><li><a class="nav-link" href="/zabyli-parol/">Забыли пароль</a></li><li><a class="nav-link is-active" href="/sovety/" aria-current="page">Памятки</a></li><li><a class="nav-link" href="/#kak-nayti">Как найти</a></li>
+      </ul>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-label="Тёмная тема" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="i-moon size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" />
-</svg><svg class="i-sun size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+</svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="i-sun size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
   <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />
 </svg></button>
-        <a href="tel:+79616004440" class="hidden md:inline-flex btn btn-call btn-sm font-mono tabular-nums">8 961 600-44-40</a>
-        <details class="menu lg:hidden">
-          <summary aria-label="Меню" class="menu-btn icon-btn"><svg class="size-6 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+      <a href="tel:+79616004440" class="hidden md:inline-flex btn btn-call btn-sm font-mono tabular-nums">8&nbsp;961&nbsp;600-44-40</a>
+      <details class="menu lg:hidden" data-mobile-menu>
+        <summary aria-label="Меню" class="menu-btn icon-btn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M4 6l16 0" />
   <path d="M4 12l16 0" />
   <path d="M4 18l16 0" />
 </svg></summary>
-          <nav aria-label="Меню" class="menu-panel">
-            <a href="/zamena-ekrana/">Замена экрана</a>
-            <a href="/zamena-akkumulyatora/">Аккумулятор</a>
-            <a href="/ne-zaryazhaetsya/">Не заряжается</a>
-            <a href="/zabyli-parol/">Забыли пароль</a>
-            <a href="/sovety/">Советы</a>
-            <a href="/#kak-nayti">Как найти</a>
-          </nav>
-        </details>
-      </div>
+        <nav aria-label="Меню" class="menu-panel">
+          <a href="/zamena-ekrana/">Замена экрана</a><a href="/zamena-akkumulyatora/">Аккумулятор</a><a href="/ne-zaryazhaetsya/">Не заряжается</a><a href="/zabyli-parol/">Забыли пароль</a><a href="/sovety/" class="is-active" aria-current="page">Памятки</a><a href="/#kak-nayti">Как найти</a>
+          <div class="mt-2 pt-2 border-t border-edge">
+            <a href="tel:+79616004440" class="flex items-center justify-between font-mono text-sm text-accent-text">8&nbsp;961&nbsp;600-44-40</a>
+          </div>
+        </nav>
+      </details>
     </div>
   </div>
 </header>
 
 <main id="main" tabindex="-1">
-<nav aria-label="Навигация" class="wrap pt-6 text-base text-muted max-md:text-center"><a href="/" class="hover:text-text underline-offset-4 hover:underline">Главная</a><span aria-hidden="true" class="px-2">/</span><a href="/sovety/" class="hover:text-text underline-offset-4 hover:underline">Советы</a><span aria-hidden="true" class="px-2">/</span><span aria-current="page" class="text-text">Телефон упал в воду</span></nav><article class="wrap py-10 md:py-14">
-  <p class="text-muted text-base max-md:text-center">7 октября 2026</p>
-  <h1 class="h1 mt-3 max-w-[22ch]">Телефон упал в воду: что делать сразу</h1>
-  <div class="prose-nova mt-8"><p>Достаньте телефон из воды и не давайте ему работать мокрым: выключите его, не заряжайте и не грейте. Дальше всё зависит от двух вещей: есть ли у телефона защита от воды и в чём он побывал — в чистой воде или в море, чае, соке.</p>
+<nav aria-label="Навигация" class="wrap pt-4 text-sm text-muted flex flex-wrap items-center"><a href="/" class="inline-flex items-center min-h-11 hover:text-text underline-offset-4 hover:underline">Главная</a><span aria-hidden="true" class="px-2 text-muted">/</span><a href="/sovety/" class="inline-flex items-center min-h-11 hover:text-text underline-offset-4 hover:underline">Памятки</a><span aria-hidden="true" class="px-2 text-muted">/</span><span aria-current="page" class="inline-flex items-center min-h-11 text-text">Телефон упал в воду</span></nav><article class="wrap py-8 md:py-12">
+  <p class="text-xs font-medium text-muted">До визита</p>
+  <h1 class="h1 mt-2 max-w-[24ch]">Телефон упал в воду: что делать сразу</h1>
+  <div class="local-bar mt-6"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted mt-0.5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+  <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
+</svg><p class="text-sm text-secondary"><strong class="font-medium text-text">Вы в&nbsp;Липецке?</strong> Если не хотите рисковать с телефоном — позвоните в&nbsp;«Мастер НОВА» (ТЦ&nbsp;«Меркурий», цокольный этаж): <a href="tel:+79616004440" class="font-mono font-medium text-accent-text underline underline-offset-4 whitespace-nowrap">8&nbsp;961&nbsp;600-44-40</a>, подскажем, стоит ли везти аппарат.</p></div>
+  <div class="prose-nova mt-8"><p>Достаньте телефон из воды и не давайте ему работать мокрым: выключите его, не заряжайте и не грейте. Дальше всё зависит от двух вещей — есть ли у телефона защита от воды и в чём он побывал (в пресной воде или в море, чае, соке).</p>
 
-<h2>Первые пять минут</h2>
+<h2>Первые 5&nbsp;минут</h2>
 <ol>
   <li>Достаньте телефон из воды, отключите кабель и наушники. Выключите его, если он ещё работает. Если уже выключился — не включайте, чтобы проверить, живой ли.</li>
   <li>Снимите чехол. Протрите корпус мягкой тканью без ворса.</li>
@@ -279,23 +244,24 @@
   <li>Когда корпус сухой, выньте лоток с SIM-картой и карту памяти.</li>
   <li>Оставьте телефон в сухом проветриваемом месте при комнатной температуре. Можно поставить его перед вентилятором с прохладным воздухом.</li>
 </ol>
-<p class="note">В разъём ничего не вставляйте: ни ватную палочку, ни салфетку, ни зубочистку. Так советует <a href="https://support.apple.com/ru-ru/108039">Apple</a>.</p>
+<p class="note">В разъём ничего не вставляйте: ни ватную палочку, ни салфетку, ни зубочистку. Так советует <a href="https://support.apple.com/ru-ru/108039" target="_blank" rel="noopener noreferrer">Apple</a>.</p>
 
 <h2>Есть ли у телефона защита от воды</h2>
-<p>Если в характеристиках модели указано IP67, IP68 или IPX8, телефон выдерживает недолгое погружение в пресную воду. У iPhone такая защита есть начиная с iPhone 7. У Samsung — у флагманов серии S начиная с S7, у Note начиная с Note 8, у складных начиная с Z Fold3 и Z Flip3 и у части серии A. Точнее — в характеристиках вашей модели.</p>
+<p>Если в характеристиках модели указано IP67, IP68 или IPX8, телефон выдерживает недолгое погружение в пресную воду. У&nbsp;iPhone такая защита есть начиная с&nbsp;iPhone&nbsp;7. У&nbsp;Samsung — у флагманов серии S начиная с S7, у Note начиная с Note&nbsp;8, у складных начиная с Z Fold3 и Z Flip3 и у части серии A.</p>
 <ul>
-  <li>IP67 — до 1 метра на 30 минут. Для IP68 условия задаёт производитель: у iPhone 12 и новее, кроме SE, — до 6 метров на 30 минут, у Samsung — до 1,5 метра на 30 минут.</li>
+  <li>IP67 — до&nbsp;1&nbsp;метра на&nbsp;30&nbsp;минут. Для IP68 условия задаёт производитель: у&nbsp;iPhone&nbsp;12 и новее (кроме SE) — до&nbsp;6&nbsp;метров на&nbsp;30&nbsp;минут, у&nbsp;Samsung — до&nbsp;1,5&nbsp;метра на&nbsp;30&nbsp;минут.</li>
   <li>Защиту проверяют в пресной воде. Море, бассейн и мыльная вода в ванне — уже другой случай.</li>
   <li>Защита не вечная: со временем она слабеет от износа и повреждений.</li>
 </ul>
-<p>Телефон без защиты не включайте, пока он полностью не высохнет, и покажите его мастеру. Ждать, что он «сам просохнет», рискованно: даже после просушки влага может остаться внутри.</p>
+<p>Телефон без защиты не включайте, пока он полностью не высохнет, и покажите его мастеру. Ждать, что он «сам просохнет», рискованно: даже после просушки влага часто остаётся внутри.</p>
 
 <h2>Если это была морская вода, чай или сок</h2>
 <p>Морскую воду Роскачество называет самой опасной для электроники: соль делает её хорошим проводником и вызывает коррозию. После высыхания соль и песок могут забить микрофон и динамики.</p>
-<p>Для таких случаев <a href="https://www.samsung.com/ru/support/mobile-devices/mobile-device-damaged-by-water">Samsung</a> советует промыть телефон чистой пресной водой, а потом высушить по шагам выше. Apple — если на iPhone попали брызги другой жидкости, не воды, промыть это место водой из-под крана. Промывать можно только телефон с защитой IP67, IP68 или IPX8. Телефон без защиты не промывайте, а несите в мастерскую в тот же день.</p>
+<p>Для таких случаев <a href="https://www.samsung.com/ru/support/mobile-devices/mobile-device-damaged-by-water" target="_blank" rel="noopener noreferrer">Samsung</a> советует промыть телефон чистой пресной водой и высушить по шагам выше. Apple рекомендует промыть место попадания брызг водой из-под крана.</p>
+<p>Важно: промывать можно только телефон с защитой IP67, IP68 или IPX8. Аппарат без защиты не промывайте — несите в мастерскую в тот же день.</p>
 
 <h2>Когда можно заряжать</h2>
-<p>Только когда телефон полностью высох. Apple просит подождать не меньше 5 часов, а полное высыхание может занять до суток. Если заряжать телефон с мокрым разъёмом, контакты могут окислиться, а разъём — выйти из строя насовсем.</p>
+<p>Только когда телефон полностью высох. Apple просит подождать не меньше&nbsp;5&nbsp;часов, а полное высыхание может занять до суток. Если заряжать телефон с мокрым разъёмом, контакты окислятся, и разъём выйдет из строя насовсем.</p>
 <ul>
   <li>iPhone XS, XR и новее сам предупреждает о жидкости в разъёме и не даёт заряжаться. Кнопкой «Аварийный обход» без крайней нужды не пользуйтесь.</li>
   <li>Samsung показывает значок капли и не заряжается, пока разъём не высохнет.</li>
@@ -304,213 +270,137 @@
 
 <h2>Чего делать нельзя</h2>
 <ul>
-  <li><strong>Класть в рис.</strong> Apple <a href="https://support.apple.com/ru-ru/102643">прямо просит этого не делать</a>: частицы риса могут повредить телефон. По словам Роскачества, рис впитывает влагу из воздуха, а не изнутри корпуса, и оставляет пыль, которая может попасть в разъёмы.</li>
-  <li><strong>Сушить феном, на батарее, в духовке или на солнце.</strong> Производители запрещают сушить телефон нагревом. Можно только прохладный воздух.</li>
-  <li><strong>Продувать баллоном со сжатым воздухом.</strong> Это запрещают и Apple, и Samsung.</li>
-  <li><strong>Опускать в спирт и класть в морозилку.</strong> Samsung в своём блоге предупреждает: спирт может повредить экран и корпус, а лёд — детали внутри.</li>
+  <li><strong>Класть в рис.</strong> Apple <a href="https://support.apple.com/ru-ru/102643" target="_blank" rel="noopener noreferrer">прямо просит этого не делать</a>: частицы риса могут повредить телефон. По словам Роскачества, рис впитывает влагу из воздуха, а не изнутри корпуса, и оставляет пыль в разъёмах.</li>
+  <li><strong>Сушить феном, на батарее, в духовке или на солнце.</strong> Производители запрещают сушить телефон нагревом — допустим только прохладный воздух.</li>
+  <li><strong>Продувать баллоном со сжатым воздухом.</strong> Это запрещают и&nbsp;Apple, и&nbsp;Samsung.</li>
+  <li><strong>Опускать в спирт и класть в морозилку.</strong> Samsung предупреждает: спирт может повредить экран и корпус, а лёд — детали внутри.</li>
   <li><strong>Разбирать телефон самому.</strong> Apple просит не разбирать iPhone и даже не выкручивать винты.</li>
 </ul>
 
 <h2>Если телефон заработал</h2>
-<p>Это хороший знак, но ещё не значит, что всё в порядке. Samsung предупреждает: повреждение внутри возможно, даже если телефон работает как обычно. По словам Роскачества, коррозия может проявиться через недели или месяцы.</p>
-<p>Приглушённый звук сразу после пресной воды — нормально: вода в динамике испарится, и звук вернётся. А если через время телефон <a href="/ne-zaryazhaetsya/">перестал заряжаться</a>, начал греться или выключаться, покажите его мастеру.</p>
+<p>Это хороший знак, но ещё не гарантия, что всё в порядке. Samsung предупреждает: повреждение внутри возможно, даже если телефон работает как обычно. По словам Роскачества, коррозия может проявиться через недели или месяцы.</p>
+<p>Приглушённый звук сразу после пресной воды — нормально: влага в динамике испарится, и звук вернётся. А если через время телефон <a href="/ne-zaryazhaetsya/">перестал заряжаться</a>, начал греться или выключаться, покажите его мастеру.</p>
 
 <h2>Когда нести в мастерскую сразу</h2>
 <ul>
   <li>у телефона нет защиты от воды;</li>
   <li>после морской воды звук остался тихим и после просушки — соль и песок могли забить динамик и микрофон;</li>
-  <li>после просушки он <a href="/sovety/telefon-ne-vklyuchaetsya/">не включается</a>, греется или не заряжается;</li>
+  <li>после просушки аппарат <a href="/sovety/telefon-ne-vklyuchaetsya/">не включается</a>, греется или не заряжается;</li>
   <li>заработал, но через время начались сбои.</li>
 </ul>
-<p>Позвоните заранее и скажите мастеру модель телефона, в чём он побывал и что вы уже успели сделать — включали ли его и ставили ли на зарядку. Мастер скажет, стоит ли везти телефон. «Мастер НОВА» находится в Липецке, на цокольном этаже ТЦ «Меркурий». В <a href="https://2gis.ru/lipetsk/firm/7881827628881690/tab/reviews">отзыве на 2ГИС</a> клиент пишет, что здесь починили его iPhone после воды, хотя в двух других мастерских не смогли.</p>
+<p>Позвоните заранее и скажите мастеру модель, в чём побывал аппарат и включали ли его. «Мастер НОВА» находится в&nbsp;Липецке, в цоколе ТЦ&nbsp;«Меркурий»: в <a href="https://2gis.ru/lipetsk/firm/7881827628881690/tab/reviews" target="_blank" rel="noopener noreferrer">отзыве на&nbsp;2ГИС</a> клиент пишет, что здесь починили его iPhone после воды, хотя в двух других мастерских не смогли.</p>
 </div>
 </article>
+<section class="wrap py-12 md:py-16" aria-labelledby="faq-title">
+  <h2 id="faq-title" class="h2-left">Вопросы и ответы</h2>
+  <div class="mt-8 max-w-3xl divide-y divide-edge border-y border-edge"><details class="faq group">
+  <summary><span>Покроет ли гарантия ремонт после воды?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted transition-transform duration-150 group-open:rotate-180 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M6 9l6 6l6 -6" />
+</svg></summary>
+  <div class="faq-a">У&nbsp;Apple и&nbsp;Google — нет: повреждение жидкостью не гарантийный случай. Apple добавляет, что дополнительные права может давать закон о защите прав потребителей.</div>
+</details><details class="faq group">
+  <summary><span>Как сервис узнаёт, что телефон был в воде?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted transition-transform duration-150 group-open:rotate-180 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M6 9l6 6l6 -6" />
+</svg></summary>
+  <div class="faq-a">В&nbsp;iPhone есть индикатор контакта с жидкостью. Обычно он белый или серебристый, после воды становится красным. От влажности воздуха и перепадов температуры в обычных условиях он не срабатывает.</div>
+</details><details class="faq group">
+  <summary><span>Можно ли сушить телефон в силикагеле?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted transition-transform duration-150 group-open:rotate-180 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M6 9l6 6l6 -6" />
+</svg></summary>
+  <div class="faq-a">Можно, но это не замена просушке в мастерской. Роскачество советует при острой необходимости брать силикагель вместо риса, Samsung — держать в нём телефон минимум&nbsp;2&nbsp;дня.</div>
+</details></div>
+</section>
 <section class="wrap py-12 md:py-16" aria-labelledby="cta-title">
-  <div class="rounded-box glass px-6 py-10 md:px-12 md:py-12 grid gap-8 md:grid-cols-[1.4fr_1fr] md:items-center">
-    <div class="max-md:text-center">
-      <h2 id="cta-title" class="h2">Точную цену скажем по фото в WhatsApp</h2>
-      <p class="mt-3 text-muted max-w-[52ch] max-md:mx-auto">Сфотографируйте поломку и напишите модель телефона. Или просто позвоните.</p>
+  <div class="card px-6 py-8 md:px-10 md:py-10 grid gap-6 md:grid-cols-[1.35fr_1fr] md:items-center">
+    <div>
+      <h2 id="cta-title" class="h2-left">Подскажем, стоит ли везти телефон после воды</h2>
+      <p class="mt-3 text-secondary max-w-[52ch]">Назовите модель, в какую жидкость попал телефон и ставили ли его на зарядку — сразу скажем, нужна ли срочная просушка в ТЦ&nbsp;«Меркурий».</p>
+      <p class="mt-3 text-sm text-muted">Телефон мастерской: <a href="tel:+79616004440" class="font-mono font-medium text-text underline decoration-edge underline-offset-4 hover:text-accent-text whitespace-nowrap">8&nbsp;961&nbsp;600-44-40</a></p>
     </div>
-    <div class="grid gap-3 sm:grid-cols-2 md:grid-cols-1"><a href="tel:+79616004440" class="btn btn-call "><svg class="size-6 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+    <div class="grid gap-3 sm:grid-cols-2 md:grid-cols-1"><a href="tel:+79616004440" class="btn btn-call"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
-</svg><span>Позвонить</span></a><a href="https://wa.me/79616004440" class="btn btn-wa " target="_blank" rel="noopener"><svg class="size-6 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+</svg><span>Позвонить</span></a><a href="https://wa.me/79616004440?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%20%D0%BF%D0%BE%D0%BF%D0%B0%D0%BB%20%D0%B2%20%D0%B2%D0%BE%D0%B4%D1%83.%20%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%B8%20%D0%B2%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B6%D0%B8%D0%B4%D0%BA%D0%BE%D1%81%D1%82%D0%B8%20%D0%BF%D0%BE%D0%B1%D1%8B%D0%B2%D0%B0%D0%BB%3A%20" class="btn btn-wa" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
   <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
-</svg><span>Написать в WhatsApp</span></a></div>
+</svg><span>Написать в&nbsp;WhatsApp</span></a></div>
   </div>
 </section>
-<section class="wrap pb-6" aria-label="Как нас найти">
-  <div class="rounded-box glass p-6 md:p-8 flex flex-col md:flex-row gap-6 md:items-center md:justify-between">
-    <p class="flex gap-3 items-start"><svg class="size-7 text-accent-text mt-0.5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+<section class="wrap pb-8" aria-label="Как нас найти">
+  <div class="card p-6 md:p-8 flex flex-col md:flex-row gap-6 md:items-center md:justify-between">
+    <p class="flex gap-3 items-start"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted mt-1 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
   <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
 </svg>
-      <span><b>ТЦ «Меркурий», цокольный этаж</b>, площадь Победы, 1.<br>
-      <span class="text-muted">Вход крайний, со стороны ул. Советской, и сразу вниз.</span></span></p>
-    <a href="/#kak-nayti" class="link-arrow whitespace-nowrap">Схема входа <svg class="size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+      <span><strong class="font-medium text-text">ТЦ&nbsp;«Меркурий», цокольный этаж</strong>, площадь&nbsp;Победы,&nbsp;1.<br>
+      <span class="text-muted">Вход — крайний вход со стороны ул.&nbsp;Советской, сразу вниз.</span></span></p>
+    <div class="flex flex-wrap items-center gap-x-6 gap-y-2 shrink-0">
+      <a href="/#kak-nayti" class="link-arrow whitespace-nowrap">Схема входа <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M5 12l14 0" />
   <path d="M13 18l6 -6" />
   <path d="M13 6l6 6" />
 </svg></a>
+      <a href="/masternova.vcf" download="masternova.vcf" class="link-quiet whitespace-nowrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M20 6v12a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2" />
+  <path d="M10 16h6" />
+  <path d="M11 11a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M4 8h3" />
+  <path d="M4 12h3" />
+  <path d="M4 16h3" />
+</svg>Сохранить контакт</a>
+    </div>
   </div>
-</section>
-<section class="wrap py-12 md:py-16" aria-labelledby="faq-title">
-  <h2 id="faq-title" class="h2">Вопросы и ответы</h2>
-  <div class="mt-8 max-w-3xl divide-y divide-edge border-y border-edge"><details class="faq group">
-  <summary><span>Покроет ли гарантия ремонт после воды?</span><svg class="size-6 text-muted transition-transform group-open:rotate-180 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M6 9l6 6l6 -6" />
-</svg></summary>
-  <div class="faq-a">У Apple и Google — нет: повреждение жидкостью не гарантийный случай. Apple добавляет, что дополнительные права может давать закон о защите прав потребителей.</div>
-</details><details class="faq group">
-  <summary><span>Как сервис узнаёт, что телефон был в воде?</span><svg class="size-6 text-muted transition-transform group-open:rotate-180 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M6 9l6 6l6 -6" />
-</svg></summary>
-  <div class="faq-a">В iPhone есть индикатор контакта с жидкостью. Обычно он белый или серебристый, после воды становится красным. От влажности воздуха и перепадов температуры в обычных условиях он не срабатывает.</div>
-</details><details class="faq group">
-  <summary><span>Можно ли сушить телефон в силикагеле?</span><svg class="size-6 text-muted transition-transform group-open:rotate-180 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
-  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-  <path d="M6 9l6 6l6 -6" />
-</svg></summary>
-  <div class="faq-a">Можно, но это не замена просушке в мастерской. Роскачество советует при острой необходимости брать силикагель вместо риса, Samsung — держать в нём телефон минимум 2 дня.</div>
-</details></div>
 </section>
 </main>
 
-<footer class="border-t border-edge mt-6 pb-28 md:pb-10">
-  <div class="wrap grid gap-10 py-12 md:grid-cols-3 max-md:text-center">
+<footer class="border-t border-edge mt-12 pb-28 md:pb-12">
+  <div class="wrap grid gap-8 py-12 md:grid-cols-3">
     <div>
       <p class="logo"><span class="sr-only">Мастер НОВА</span><span aria-hidden="true">Мастер НОВ<svg class="logo-a" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6 21.9 21.6H2.1Z" fill="none" stroke="currentColor" stroke-width="3.9" stroke-linejoin="round"/><path d="M7.3 15.5c1.6-2.2 3.2-3.2 4.7-3.2s3.1 1 4.7 3.2c-1.6 2.2-3.2 3.2-4.7 3.2s-3.1-1-4.7-3.2Z" fill="none" stroke="var(--accent-text)" stroke-width="1.6"/><circle cx="12" cy="15.5" r="1.6" fill="var(--accent-text)"/></svg></span></p>
-      <p class="mt-3 text-muted">Ремонт телефонов, планшетов, ноутбуков и зарядок в Липецке.</p>
-    </div>
-    <div>
-      <p class="font-semibold">Адрес</p>
-      <address class="not-italic mt-2 text-muted">398001, Липецк, площадь Победы, 1<br>ТЦ «Меркурий», цокольный этаж<br>Вход крайний, со стороны ул. Советской</address>
-      <p class="mt-3 flex flex-wrap gap-x-5 gap-y-2 max-md:justify-center">
-        <a href="https://yandex.ru/maps/org/master_nova/114632558328/" class="link-arrow" target="_blank" rel="noopener">Яндекс Карты</a>
-        <a href="https://2gis.ru/lipetsk/firm/7881827628881690" class="link-arrow" target="_blank" rel="noopener">2ГИС</a>
+      <p class="mt-3 text-secondary max-w-[34ch]">Ремонт телефонов, планшетов, ноутбуков и зарядок в&nbsp;Липецке.</p>
+      <p class="mt-4">
+        <a href="/masternova.vcf" download="masternova.vcf" class="link-quiet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M20 6v12a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2" />
+  <path d="M10 16h6" />
+  <path d="M11 11a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M4 8h3" />
+  <path d="M4 12h3" />
+  <path d="M4 16h3" />
+</svg>Сохранить мастера в контакты</a>
       </p>
     </div>
     <div>
-      <p class="font-semibold">Часы работы</p>
-      <dl class="mt-2 text-muted max-w-64 grid gap-1 max-md:mx-auto"><div class="flex justify-between gap-4"><dt>Пн-Пт</dt><dd class="tabular-nums">с 9:00 до 18:00</dd></div><div class="flex justify-between gap-4"><dt>Сб, Вс</dt><dd class="tabular-nums">с 10:00 до 14:00</dd></div></dl>
-      <p class="mt-4"><a href="tel:+79616004440" class="font-mono text-2xl font-bold tabular-nums text-accent-text hover:text-text">8 961 600-44-40</a></p>
+      <p class="text-sm font-medium text-text">Адрес</p>
+      <address class="not-italic mt-2 text-secondary">398001, Липецк, площадь&nbsp;Победы,&nbsp;1<br>ТЦ&nbsp;«Меркурий», цокольный этаж<br>Вход — крайний вход со стороны ул.&nbsp;Советской, сразу вниз</address>
+      <p class="mt-3 flex flex-wrap gap-x-6 gap-y-1">
+        <a href="https://yandex.ru/maps/org/master_nova/114632558328/" class="link-arrow" target="_blank" rel="noopener noreferrer">Яндекс Карты</a>
+        <a href="https://2gis.ru/lipetsk/firm/7881827628881690" class="link-arrow" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </p>
+    </div>
+    <div>
+      <p class="text-sm font-medium text-text">Часы работы</p>
+      <dl class="mt-2 text-secondary max-w-64 grid gap-1"><div class="flex justify-between gap-4"><dt class="whitespace-nowrap">Пн–Пт</dt><dd class="font-mono tabular-nums whitespace-nowrap">с&nbsp;09:00 до&nbsp;18:00</dd></div><div class="flex justify-between gap-4"><dt class="whitespace-nowrap">Сб–Вс</dt><dd class="font-mono tabular-nums whitespace-nowrap">с&nbsp;10:00 до&nbsp;14:00</dd></div></dl>
+      <p class="mt-4"><a href="tel:+79616004440" class="inline-flex items-center min-h-11 font-mono text-xl font-medium tabular-nums text-accent-text hover:text-text whitespace-nowrap">8&nbsp;961&nbsp;600-44-40</a></p>
     </div>
   </div>
-  <p class="wrap text-sm text-muted max-md:text-center">Сайт использует cookies Яндекс Метрики для анализа посещаемости.</p>
+  <p class="wrap text-sm text-muted">Сайт использует файлы куки Яндекс Метрики для анализа посещаемости.</p>
 </footer>
 
 <div class="fixed inset-x-0 bottom-0 z-40 p-2 md:hidden" role="region" aria-label="Связаться">
-  <div class="glass-blur rounded-[20px] grid grid-cols-2 gap-2 p-2">
-    <a href="tel:+79616004440" class="btn btn-call !min-h-12 !shadow-none"><svg class="size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <div class="mobile-dock grid grid-cols-2 gap-2 p-2">
+    <a href="tel:+79616004440" class="btn btn-call !min-h-11 !rounded-[8px]"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
 </svg><span>Позвонить</span></a>
-    <a href="https://wa.me/79616004440" class="btn btn-wa !min-h-12" target="_blank" rel="noopener"><svg class="size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+    <a href="https://wa.me/79616004440?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%20%D0%BF%D0%BE%D0%BF%D0%B0%D0%BB%20%D0%B2%20%D0%B2%D0%BE%D0%B4%D1%83.%20%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D0%B8%20%D0%B2%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B6%D0%B8%D0%B4%D0%BA%D0%BE%D1%81%D1%82%D0%B8%20%D0%BF%D0%BE%D0%B1%D1%8B%D0%B2%D0%B0%D0%BB%3A%20" class="btn btn-wa !min-h-11 !rounded-[8px]" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
   <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
@@ -519,7 +409,7 @@
 </div>
 
 <script>
-// Переключатель темы: выбор запоминаем, дальше он важнее настройки устройства
+// Переключатель темы
 (function () {
   var b = document.querySelector('[data-theme-toggle]'); if (!b || !window.applyTheme) return;
   applyTheme(document.documentElement.getAttribute('data-theme'));
@@ -529,25 +419,42 @@
     try { localStorage.setItem('theme', t); } catch (e) {}
   });
 })();
-// Цели Метрики: один обработчик на все ссылки, распознаём по href
+// Закрытие мобильного меню по Escape, клику снаружи и выбору ссылки
 (function () {
-  function goal(id) { if (typeof ym === 'function') ym(window.YM_ID, 'reachGoal', id); }
+  var m = document.querySelector('[data-mobile-menu]'); if (!m) return;
+  document.addEventListener('click', function (e) {
+    if (m.open && !m.contains(e.target)) m.open = false;
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && m.open) m.open = false;
+  });
+  m.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { m.open = false; });
+  });
+})();
+// Цели Метрики: один обработчик на все ссылки (очередь window.ym готова сразу)
+(function () {
+  function goal(id) { if (typeof ym === 'function' && window.YM_ID) ym(window.YM_ID, 'reachGoal', id); }
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '';
     if (h.indexOf('tel:') === 0) { goal('click_phone'); return; }
+    if (h.indexOf('wa.me/?') !== -1) { goal('click_share'); return; }
     if (h.indexOf('wa.me/') !== -1) { goal('click_whatsapp'); goal('click_messenger_any'); return; }
+    if (h.indexOf('masternova.vcf') !== -1) { goal('click_vcard'); return; }
+    if (h.indexOf('add-review') !== -1 || h.indexOf('/tab/reviews') !== -1) { goal('click_review'); return; }
     if (h.indexOf('yandex.ru/maps') !== -1 || h.indexOf('2gis.ru') !== -1) { goal('click_route'); }
   });
 })();
 </script>
 <script>
 window.YM_ID=113524409;
-window.addEventListener('load',function(){setTimeout(function(){
-(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
-k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=113524409','ym');
+window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)};
+window.ym.l=1*new Date();
 ym(113524409,'init',{ssr:true,clickmap:true,trackLinks:true,accurateTrackBounce:true,referrer:document.referrer,url:location.href});
+window.addEventListener('load',function(){setTimeout(function(){
+var k=document.createElement('script'),a=document.getElementsByTagName('script')[0];
+k.async=1;k.src='https://mc.yandex.ru/metrika/tag.js?id=113524409';a.parentNode.insertBefore(k,a);
 },1500)});
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/113524409" style="position:absolute;left:-9999px" alt=""></div></noscript>

@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid&phone
 
 # ИИ-поисковики: разрешены явно, чтобы мастерская попадала в ответы ассистентов
 User-agent: GPTBot

@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Ремонт телефонов в Липецке, ТЦ «Меркурий» | Мастер НОВА</title>
 <meta name="description" content="Мастерская «Мастер НОВА» в цоколе ТЦ «Меркурий» у площади Победы. Ремонт телефонов, ноутбуков, зарядок и кнопочных телефонов в Липецке. 8 961 600-44-40.">
 <link rel="canonical" href="https://masternova.ru/">
-<meta name="theme-color" content="#e9eef5">
+<meta name="theme-color" content="#F6F4EF">
 <script>
 // Тема до первой отрисовки: выбор пользователя из localStorage, иначе настройка устройства
 (function () {
@@ -15,12 +16,14 @@
   window.applyTheme = function (t) {
     d.setAttribute('data-theme', t);
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', t === 'dark' ? '#080b11' : '#e9eef5');
+    if (m) m.setAttribute('content', t === 'dark' ? '#14161A' : '#F6F4EF');
     var b = document.querySelector('[data-theme-toggle]');
-    if (b) b.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
+    if (b) {
+      b.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
+      b.setAttribute('aria-label', t === 'dark' ? 'Светлая тема' : 'Тёмная тема');
+    }
   };
   applyTheme(saved === 'dark' || saved === 'light' ? saved : (mq.matches ? 'dark' : 'light'));
-  // Пока посетитель сам не выбрал тему, следуем за устройством
   if (mq.addEventListener) mq.addEventListener('change', function (e) {
     var s = null; try { s = localStorage.getItem('theme'); } catch (x) {}
     if (!s) applyTheme(e.matches ? 'dark' : 'light');
@@ -66,7 +69,7 @@
    "url": "https://masternova.ru/",
    "telephone": "+79616004440",
    "image": "https://masternova.ru/og.png",
-   "logo": "https://masternova.ru/favicon.svg",
+   "logo": "https://masternova.ru/apple-touch-icon.png",
    "address": {
     "@type": "PostalAddress",
     "streetAddress": "площадь Победы, 1, ТЦ «Меркурий», цокольный этаж",
@@ -128,7 +131,7 @@
      "name": "Почему 88 минут, а не полтора часа?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Потому что на две минуты быстрее. А если серьёзно, это срок, за который мы стараемся успеть, когда нужная деталь есть в наличии. Если деталь надо заказать, скажем срок сразу."
+      "text": "Потому что на две минуты быстрее. А если серьёзно, это ориентир срока, за который мы стараемся успеть, когда нужная деталь есть в наличии. Если деталь надо заказать, скажем срок сразу."
      }
     },
     {
@@ -136,7 +139,7 @@
      "name": "Сколько стоит ремонт?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Зависит от модели и поломки. Пришлите фото и модель телефона в WhatsApp на номер 8 961 600-44-40, и мы назовём цену."
+      "text": "Зависит от модели и поломки. Выберите поломку в подсказке выше или пришлите фото и модель в WhatsApp на номер 8 961 600-44-40 — назовём цену."
      }
     },
     {
@@ -152,7 +155,7 @@
      "name": "Разблокируете чужой или найденный телефон?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Нет. Восстанавливаем доступ только владельцу, с документом и подтверждением, что телефон ваш. Найденный телефон лучше отнести в полицию."
+      "text": "Нет. Восстанавливаем доступ только владельцу, с паспортом и подтверждением, что телефон ваш. Найденный телефон лучше отнести в полицию."
      }
     },
     {
@@ -170,314 +173,272 @@
 </script>
 </head>
 <body class="font-sans antialiased">
-<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-accent focus:text-white focus:px-4 focus:py-2 focus:rounded-box">К содержанию</a>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-accent focus:text-white focus:px-4 focus:py-2 focus:rounded-[10px]">К содержанию</a>
 
-<header class="sticky top-0 z-40 pt-2 md:pt-4">
-  <div class="wrap">
-    <div class="glass-blur rounded-[20px] flex h-14 md:h-15 items-center justify-between gap-4 pl-4 pr-1.5 md:pl-6 md:pr-2.5">
-      <a href="/" class="logo" aria-label="Мастер НОВА — на главную"><span class="sr-only">Мастер НОВА</span><span aria-hidden="true">Мастер НОВ<svg class="logo-a" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6 21.9 21.6H2.1Z" fill="none" stroke="currentColor" stroke-width="3.9" stroke-linejoin="round"/><path d="M7.3 15.5c1.6-2.2 3.2-3.2 4.7-3.2s3.1 1 4.7 3.2c-1.6 2.2-3.2 3.2-4.7 3.2s-3.1-1-4.7-3.2Z" fill="none" stroke="var(--accent-text)" stroke-width="1.6"/><circle cx="12" cy="15.5" r="1.6" fill="var(--accent-text)"/></svg></span></a>
-      <nav aria-label="Основное меню" class="hidden lg:block grow pl-4">
-        <ul class="flex items-center gap-6 text-[15px]">
-          <li><a class="nav-link" href="/zamena-ekrana/">Экран</a></li>
-          <li><a class="nav-link" href="/zamena-akkumulyatora/">Аккумулятор</a></li>
-          <li><a class="nav-link" href="/ne-zaryazhaetsya/">Не заряжается</a></li>
-          <li><a class="nav-link" href="/zabyli-parol/">Забыли пароль</a></li>
-          <li><a class="nav-link" href="/sovety/">Советы</a></li>
-          <li><a class="nav-link" href="/#kak-nayti">Как найти</a></li>
-        </ul>
-      </nav>
-      <div class="flex items-center gap-1 md:gap-2">
-        <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-label="Тёмная тема" aria-pressed="false"><svg class="i-moon size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+<header class="site-header sticky top-0 z-40">
+  <div class="wrap flex h-16 items-center justify-between gap-4">
+    <a href="/" class="logo" aria-label="Мастер НОВА — на главную"><span class="sr-only">Мастер НОВА</span><span aria-hidden="true">Мастер НОВ<svg class="logo-a" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6 21.9 21.6H2.1Z" fill="none" stroke="currentColor" stroke-width="3.9" stroke-linejoin="round"/><path d="M7.3 15.5c1.6-2.2 3.2-3.2 4.7-3.2s3.1 1 4.7 3.2c-1.6 2.2-3.2 3.2-4.7 3.2s-3.1-1-4.7-3.2Z" fill="none" stroke="var(--accent-text)" stroke-width="1.6"/><circle cx="12" cy="15.5" r="1.6" fill="var(--accent-text)"/></svg></span></a>
+    <nav aria-label="Основное меню" class="hidden lg:block grow pl-6">
+      <ul class="flex items-center gap-1 text-sm">
+        <li><a class="nav-link" href="/zamena-ekrana/">Экран</a></li><li><a class="nav-link" href="/zamena-akkumulyatora/">Аккумулятор</a></li><li><a class="nav-link" href="/ne-zaryazhaetsya/">Не заряжается</a></li><li><a class="nav-link" href="/zabyli-parol/">Забыли пароль</a></li><li><a class="nav-link" href="/sovety/">Памятки</a></li><li><a class="nav-link" href="/#kak-nayti">Как найти</a></li>
+      </ul>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button type="button" class="icon-btn theme-btn" data-theme-toggle aria-label="Тёмная тема" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="i-moon size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" />
-</svg><svg class="i-sun size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+</svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="i-sun size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
   <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />
 </svg></button>
-        <a href="tel:+79616004440" class="hidden md:inline-flex btn btn-call btn-sm font-mono tabular-nums">8 961 600-44-40</a>
-        <details class="menu lg:hidden">
-          <summary aria-label="Меню" class="menu-btn icon-btn"><svg class="size-6 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+      <a href="tel:+79616004440" class="hidden md:inline-flex btn btn-call btn-sm font-mono tabular-nums">8&nbsp;961&nbsp;600-44-40</a>
+      <details class="menu lg:hidden" data-mobile-menu>
+        <summary aria-label="Меню" class="menu-btn icon-btn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M4 6l16 0" />
   <path d="M4 12l16 0" />
   <path d="M4 18l16 0" />
 </svg></summary>
-          <nav aria-label="Меню" class="menu-panel">
-            <a href="/zamena-ekrana/">Замена экрана</a>
-            <a href="/zamena-akkumulyatora/">Аккумулятор</a>
-            <a href="/ne-zaryazhaetsya/">Не заряжается</a>
-            <a href="/zabyli-parol/">Забыли пароль</a>
-            <a href="/sovety/">Советы</a>
-            <a href="/#kak-nayti">Как найти</a>
-          </nav>
-        </details>
-      </div>
+        <nav aria-label="Меню" class="menu-panel">
+          <a href="/zamena-ekrana/">Замена экрана</a><a href="/zamena-akkumulyatora/">Аккумулятор</a><a href="/ne-zaryazhaetsya/">Не заряжается</a><a href="/zabyli-parol/">Забыли пароль</a><a href="/sovety/">Памятки</a><a href="/#kak-nayti">Как найти</a>
+          <div class="mt-2 pt-2 border-t border-edge">
+            <a href="tel:+79616004440" class="flex items-center justify-between font-mono text-sm text-accent-text">8&nbsp;961&nbsp;600-44-40</a>
+          </div>
+        </nav>
+      </details>
     </div>
   </div>
 </header>
 
 <main id="main" tabindex="-1">
-<script>
-// 3D-сборка телефона: решаем до отрисовки первого экрана, чтобы не прыгала высота (src/js/phone3d.js, этап 8.3).
-// Постер — элемент LCP: просим его сразу, не дожидаясь разбора CSS
-(function () {
-  var d = document.documentElement, on = !!window.WebGLRenderingContext && !matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (on) d.classList.add('p3d');
-  var l = document.createElement('link');
-  l.rel = 'preload'; l.as = 'image'; l.fetchPriority = 'high';
-  l.href = '/img/phone-' + (on ? 'start' : 'end') + '-' + (d.getAttribute('data-theme') === 'dark' ? 'dark' : 'light') + '.webp';
-  document.head.appendChild(l);
-})();
-</script>
-<section class="hero">
-  <div class="hero-stage wrap pt-8 pb-6 md:pt-14 md:pb-10 grid gap-x-10 md:grid-cols-[1.1fr_1fr]">
-    <div class="md:col-start-1 md:row-start-1 md:self-end max-md:text-center">
-      <p class="inline-flex items-center gap-2 text-muted"><svg class="size-5 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+<section class="wrap pt-8 pb-12 md:pt-16 md:pb-20">
+  <div class="grid gap-10 md:grid-cols-[1.15fr_0.85fr] md:items-center">
+    <div class="rise">
+      <p class="inline-flex items-center gap-2 text-sm text-muted"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
   <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
-</svg>ТЦ «Меркурий», цокольный этаж</p>
-      <h1 class="h1 mt-4 md:mt-5">Ремонт телефонов, ноутбуков и зарядок в Липецке</h1>
-      <p class="mt-5 text-lg md:text-xl font-light text-muted max-w-[34ch] max-md:mx-auto">Чиним то, от чего отказываются другие: кнопочные телефоны, любые зарядки, аккумуляторы для старых моделей.</p>
-    </div>
-    <!-- Разбитый телефон собирается в целый по прокрутке; до загрузки сцены и без WebGL — постер -->
-    <div class="hero-visual rise rise-2 md:col-start-2 md:row-start-1 md:row-span-2" aria-hidden="true"><div class="hero-poster"></div></div>
-    <div class="hero-cta grid gap-3 sm:flex sm:flex-wrap sm:max-md:justify-center md:col-start-1 md:row-start-2 md:self-start md:mt-8"><a href="tel:+79616004440" class="btn btn-call "><svg class="size-6 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+</svg>Липецк · ТЦ&nbsp;«Меркурий», цокольный этаж</p>
+      <h1 class="h1 mt-4 max-w-[16ch]">Ремонт телефонов, ноутбуков и зарядок в&nbsp;Липецке</h1>
+      <p class="mt-4 text-lg text-secondary max-w-[42ch]">Чиним то, от чего отказываются другие: кнопочные телефоны, зарядные устройства, аккумуляторы для старых моделей.</p>
+      <div class="mt-8 hidden md:flex flex-wrap items-center gap-3">
+        <a href="tel:+79616004440" class="btn btn-call"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
-</svg><span>Позвонить</span></a><a href="https://wa.me/79616004440" class="btn btn-wa " target="_blank" rel="noopener"><svg class="size-6 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+</svg><span>Позвонить</span></a>
+        <a href="https://wa.me/79616004440?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0%3A%20" class="btn btn-wa" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
   <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
-</svg><span>Написать в WhatsApp</span></a></div>
+</svg><span>Написать в&nbsp;WhatsApp</span></a>
+      </div>
+      <p class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
+        <a href="tel:+79616004440" class="font-mono font-medium text-text underline decoration-edge underline-offset-4 hover:text-accent-text whitespace-nowrap">8&nbsp;961&nbsp;600-44-40</a>
+        <span>Пн–Пт с&nbsp;09:00 до&nbsp;18:00 · Сб–Вс с&nbsp;10:00 до&nbsp;14:00</span>
+      </p>
+    </div>
+
+    <div class="rise rise-2" aria-hidden="true">
+      <div class="phone-shell">
+        <div class="phone-screen">
+          <div>
+            <div class="flex items-center justify-between text-xs text-white/75 px-1">
+              <span class="font-medium">Мастер НОВА</span>
+              <div class="phone-camera"></div>
+              <span class="font-mono tabular-nums">100&nbsp;%</span>
+            </div>
+            <div class="mt-10 text-center">
+              <p class="text-sm text-white/80" data-phone-date>Воскресенье, 13 декабря</p>
+              <p class="phone-clock mt-1" data-phone-time>10:10</p>
+            </div>
+            <div class="phone-notif mt-8">
+              <div class="flex items-start gap-3">
+                <span class="phone-notif-icon">
+                  <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+                    <path d="M12 3.2 21 20.4H3Z"/>
+                    <circle cx="12" cy="15.2" r="2" fill="currentColor" stroke="none"/>
+                  </svg>
+                </span>
+                <div class="min-w-0 grow">
+                  <div class="flex items-center justify-between gap-2 text-xs text-white/75">
+                    <span class="inline-flex items-center gap-1.5 font-medium text-white"><span class="phone-status-dot"></span>Мастер НОВА</span>
+                    <span>сейчас</span>
+                  </div>
+                  <p class="mt-1 text-sm font-medium text-white leading-snug">Телефон готов, можно забирать</p>
+                  <p class="mt-0.5 text-xs text-white/75 leading-snug">ТЦ&nbsp;«Меркурий», цокольный этаж · крайний вход со стороны ул.&nbsp;Советской</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center justify-between text-xs text-white/70 px-1 pt-6">
+              <span>Ориентир <span class="font-mono tabular-nums">88&nbsp;мин</span></span>
+              <span>2ГИС <span class="font-mono tabular-nums">4,8</span></span>
+            </div>
+            <div class="phone-home-bar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
-<script type="module">
-// Three.js тяжёлый: через 3 с после load бандл только скачивается в кеш (раньше он отнимал канал у шрифтов
-// и заголовка), а запускается по первому действию посетителя. До этого виден постер с теми же обломками.
-// ?phone= (постеры, скриншоты) запускает сразу
-if (document.documentElement.classList.contains('p3d')) {
-  const evs = ['pointermove', 'pointerdown', 'touchstart', 'wheel', 'scroll', 'keydown'];
-  let started = false;
-  const go = () => {
-    if (started) return;
-    started = true;
-    evs.forEach((e) => removeEventListener(e, go));
-    import('/assets/phone3d.js').then((m) => m.init(document.querySelector('.hero-visual')))
-      .catch(() => document.documentElement.classList.remove('p3d'));
-  };
-  evs.forEach((e) => addEventListener(e, go, { passive: true }));
-  if (location.search.includes('phone=')) go();
-  addEventListener('load', () => setTimeout(() => {
-    const l = document.createElement('link');
-    l.rel = 'prefetch'; l.href = '/assets/phone3d.js';
-    document.head.appendChild(l);
-  }, 3000), { once: true });
-}
+<script>
+// Актуальное время на экране макета: обновляется раз в минуту, 0 % CPU в покое
+(function () {
+  var tEl = document.querySelector('[data-phone-time]');
+  var dEl = document.querySelector('[data-phone-date]');
+  if (!tEl || !dEl) return;
+  var days = ['Воскресенье', 'Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота'];
+  var months = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+  function tick() {
+    var now = new Date();
+    var hh = String(now.getHours()).padStart(2, '0');
+    var mm = String(now.getMinutes()).padStart(2, '0');
+    tEl.textContent = hh + ':' + mm;
+    dEl.textContent = days[now.getDay()] + ', ' + now.getDate() + '\u00A0' + months[now.getMonth()];
+    setTimeout(tick, (60 - now.getSeconds()) * 1000 + 250);
+  }
+  tick();
+})();
 </script>
 
-<section class="wrap py-8 md:py-12" aria-labelledby="repair-title">
+<section class="wrap py-12 md:py-16" aria-labelledby="repair-title">
   <h2 id="repair-title" class="h2">Что чиним</h2>
-  <ul class="mt-6 md:mt-8 grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-4">
-    <li><a href="/zamena-ekrana/" class="service-card glass p-4 md:p-6"><svg class="size-7 md:size-8 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <li>
+      <a href="/zamena-ekrana/" class="service-card">
+        <div class="flex items-center justify-between">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M7.159 3.185c.256 -.119 .54 -.185 .841 -.185h8a2 2 0 0 1 2 2v9m0 4v1a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-13" />
   <path d="M11 4h2" />
   <path d="M3 3l18 18" />
   <path d="M12 17v.01" />
-</svg><span><span class="block text-base md:text-xl font-semibold tracking-tight">Замена экрана и стекла</span><span class="block mt-1 text-sm md:text-base text-muted">Разбили, полосы, не реагирует на касания</span></span></a></li>
-    <li><a href="/zamena-akkumulyatora/" class="service-card glass p-4 md:p-6"><svg class="size-7 md:size-8 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+</svg>
+          <span class="font-mono text-xs text-muted">01</span>
+        </div>
+        <div>
+          <span class="block text-lg font-medium text-text">Замена экрана и стекла</span>
+          <span class="block mt-1 text-sm text-secondary">Разбили, полосы, не реагирует на касания</span>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/zamena-akkumulyatora/" class="service-card">
+        <div class="flex items-center justify-between">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M6 7h11a2 2 0 0 1 2 2v.5a.5 .5 0 0 0 .5 .5a.5 .5 0 0 1 .5 .5v3a.5 .5 0 0 1 -.5 .5a.5 .5 0 0 0 -.5 .5v.5a2 2 0 0 1 -2 2h-11a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2" />
   <path d="M7 10l0 4" />
   <path d="M10 10l0 4" />
-</svg><span><span class="block text-base md:text-xl font-semibold tracking-tight">Замена аккумулятора</span><span class="block mt-1 text-sm md:text-base text-muted">Быстро садится, выключается, вздулся</span></span></a></li>
-    <li><a href="/ne-zaryazhaetsya/" class="service-card glass p-4 md:p-6"><svg class="size-7 md:size-8 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+</svg>
+          <span class="font-mono text-xs text-muted">02</span>
+        </div>
+        <div>
+          <span class="block text-lg font-medium text-text">Замена аккумулятора</span>
+          <span class="block mt-1 text-sm text-secondary">Быстро садится, выключается, вздулся</span>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/ne-zaryazhaetsya/" class="service-card">
+        <div class="flex items-center justify-between">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M9.785 6l8.215 8.215l-2.054 2.054a5.81 5.81 0 1 1 -8.215 -8.215l2.054 -2.054" />
   <path d="M4 20l3.5 -3.5" />
   <path d="M15 4l-3.5 3.5" />
   <path d="M20 9l-3.5 3.5" />
-</svg><span><span class="block text-base md:text-xl font-semibold tracking-tight">Не заряжается</span><span class="block mt-1 text-sm md:text-base text-muted">Разъём, кабель, блок питания</span></span></a></li>
-    <li><a href="/zabyli-parol/" class="service-card glass p-4 md:p-6"><svg class="size-7 md:size-8 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+</svg>
+          <span class="font-mono text-xs text-muted">03</span>
+        </div>
+        <div>
+          <span class="block text-lg font-medium text-text">Не заряжается</span>
+          <span class="block mt-1 text-sm text-secondary">Разъём, кабель, блок питания</span>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="/zabyli-parol/" class="service-card">
+        <div class="flex items-center justify-between">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -6" />
   <path d="M11 16a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
   <path d="M8 11v-5a4 4 0 0 1 8 0" />
-</svg><span><span class="block text-base md:text-xl font-semibold tracking-tight">Забыли пароль</span><span class="block mt-1 text-sm md:text-base text-muted">Восстановим доступ владельцу</span></span></a></li>
-    <li><a href="tel:+79616004440" class="service-card glass p-4 md:p-6"><svg class="size-7 md:size-8 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+</svg>
+          <span class="font-mono text-xs text-muted">04</span>
+        </div>
+        <div>
+          <span class="block text-lg font-medium text-text">Забыли пароль</span>
+          <span class="block mt-1 text-sm text-secondary">Восстановим доступ владельцу с документами</span>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="tel:+79616004440" class="service-card">
+        <div class="flex items-center justify-between">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M3 19l18 0" />
   <path d="M5 7a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1l0 -8" />
-</svg><span><span class="block text-base md:text-xl font-semibold tracking-tight">Ноутбуки и планшеты</span><span class="block mt-1 text-sm md:text-base text-muted">Позвоните, расскажите, что случилось</span></span></a></li>
-    <li><a href="tel:+79616004440" class="service-card glass p-4 md:p-6"><svg class="size-7 md:size-8 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+</svg>
+          <span class="text-xs font-medium text-accent-text">По звонку</span>
+        </div>
+        <div>
+          <span class="block text-lg font-medium text-text">Ноутбуки и планшеты</span>
+          <span class="block mt-1 text-sm text-secondary">Позвоните и расскажите, что случилось</span>
+        </div>
+      </a>
+    </li>
+    <li>
+      <a href="tel:+79616004440" class="service-card">
+        <div class="flex items-center justify-between">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M7 10h3v-3l-3.5 -3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1 -3 3l-6 -6a6 6 0 0 1 -8 -8l3.5 3.5" />
-</svg><span><span class="block text-base md:text-xl font-semibold tracking-tight">Другая техника</span><span class="block mt-1 text-sm md:text-base text-muted">Спросите по телефону, возьмёмся ли</span></span></a></li>
+</svg>
+          <span class="text-xs font-medium text-accent-text">По звонку</span>
+        </div>
+        <div>
+          <span class="block text-lg font-medium text-text">Другая техника</span>
+          <span class="block mt-1 text-sm text-secondary">Спросите по телефону, возьмёмся ли</span>
+        </div>
+      </a>
+    </li>
   </ul>
 </section>
 
-<section class="wrap py-6 md:py-10" aria-labelledby="why-title">
-  <div class="glass rounded-[28px] p-6 md:p-12 grid gap-8 lg:grid-cols-[1.2fr_repeat(3,minmax(0,1fr))] lg:items-end">
+<section class="wrap py-8 md:py-12" aria-labelledby="why-title">
+  <div class="card p-6 md:p-10 grid gap-8 lg:grid-cols-[1.2fr_repeat(3,minmax(0,1fr))] lg:items-end">
     <h2 id="why-title" class="h2">Почему несут к нам</h2>
-    <!-- 4,8 и 34 отзыва — карточка 2ГИС на 07.10.2026 (research/competitors.md); при заметном изменении обновить -->
-    <div class="grid grid-cols-3 gap-4 lg:contents max-md:text-center">
-      <div><p class="stat text-3xl md:text-5xl">88<span class="text-sm md:text-xl"> мин</span></p><p class="mt-2 text-sm md:text-base text-muted">обычный ремонт, если запчасть есть</p></div>
-      <div><p class="stat text-3xl md:text-5xl">4,8</p><p class="mt-2 text-sm md:text-base text-muted">в 2ГИС по 34 отзывам</p></div>
-      <div><p class="stat text-3xl md:text-5xl">20+<span class="text-sm md:text-xl"> лет</span></p><p class="mt-2 text-sm md:text-base text-muted">в цоколе «Меркурия», с начала 2000-х</p></div>
+    <!-- 4,8 и 34 отзыва — карточка 2ГИС на 07.10.2026 -->
+    <div class="grid gap-6 sm:grid-cols-3 lg:contents">
+      <div>
+        <p class="stat stat-accent text-3xl md:text-4xl whitespace-nowrap">88&nbsp;мин</p>
+        <p class="mt-2 text-sm text-secondary">обычный ремонт, если деталь есть в наличии</p>
+      </div>
+      <div>
+        <p class="stat text-3xl md:text-4xl">4,8</p>
+        <p class="mt-2 text-sm text-secondary">
+          <a href="https://2gis.ru/lipetsk/firm/7881827628881690/tab/reviews" class="underline decoration-edge underline-offset-4 hover:text-accent-text" target="_blank" rel="noopener noreferrer">в&nbsp;2ГИС по&nbsp;34&nbsp;отзывам</a>
+        </p>
+      </div>
+      <div>
+        <p class="stat text-3xl md:text-4xl whitespace-nowrap">20+&nbsp;лет</p>
+        <p class="mt-2 text-sm text-secondary">в цоколе «Меркурия», с начала 2000-х</p>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="wrap py-12 md:py-16" aria-labelledby="niche-title">
-  <h2 id="niche-title" class="h2 max-w-[24ch]">Берёмся за то, от чего отказываются другие</h2>
-  <div class="mt-10 grid gap-4 md:grid-cols-2 md:grid-rows-2">
-    <a href="/zamena-akkumulyatora/" class="group md:row-span-2 rounded-box glass p-7 md:p-10 flex flex-col justify-between gap-10 hover:bg-[var(--glass-hover)]">
-      <svg class="size-14 md:size-16 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <h2 id="niche-title" class="h2 max-w-[26ch]">Берёмся за то, от чего отказываются другие</h2>
+  <div class="mt-8 grid gap-4 md:grid-cols-2 md:grid-rows-2">
+    <a href="/zamena-akkumulyatora/" class="card md:row-span-2 p-6 md:p-8 flex flex-col justify-between gap-8 hover:bg-raised transition-colors">
+      <div class="flex items-center justify-between">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M4 3h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
   <path d="M18 3h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
@@ -487,21 +448,12 @@ if (document.documentElement.classList.contains('p3d')) {
   <path d="M11 10h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
   <path d="M11 17h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1" />
 </svg>
+        <span class="text-xs font-medium text-muted">Редкий профиль</span>
+      </div>
       <div>
-        <h3 class="text-2xl md:text-3xl font-semibold">Кнопочные телефоны</h3>
-        <p class="mt-3 text-muted max-w-[38ch]">Чиним кнопочные телефоны и меняем в них аккумуляторы. Старый телефон не спешите выбрасывать.</p>
-        <span class="mt-5 inline-flex items-center gap-2 font-bold">Об аккумуляторах <svg class="size-5 transition-transform group-hover:translate-x-1 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+        <h3 class="text-xl md:text-2xl font-medium text-text">Кнопочные телефоны</h3>
+        <p class="mt-3 text-secondary max-w-[38ch]">Чиним кнопочные телефоны и меняем в них аккумуляторы. Старый телефон не спешите выбрасывать.</p>
+        <span class="link-arrow mt-4">Об аккумуляторах <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M5 12l14 0" />
   <path d="M13 18l6 -6" />
@@ -509,19 +461,9 @@ if (document.documentElement.classList.contains('p3d')) {
 </svg></span>
       </div>
     </a>
-    <a href="/ne-zaryazhaetsya/" class="group rounded-box glass p-7 flex gap-5 items-start hover:bg-[var(--glass-hover)]">
-      <svg class="size-10 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+    <a href="/ne-zaryazhaetsya/" class="card p-6 flex flex-col justify-between gap-4 hover:bg-raised transition-colors">
+      <div class="flex items-start gap-4">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted mt-1 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M7 12l5 5l-1.5 1.5a3.536 3.536 0 1 1 -5 -5l1.5 -1.5" />
   <path d="M17 12l-5 -5l1.5 -1.5a3.536 3.536 0 1 1 5 5l-1.5 1.5" />
@@ -530,102 +472,111 @@ if (document.documentElement.classList.contains('p3d')) {
   <path d="M10 11l-2 2" />
   <path d="M13 14l-2 2" />
 </svg>
-      <div>
-        <h3 class="text-xl md:text-2xl font-bold">Любые зарядные устройства</h3>
-        <p class="mt-2 text-muted">Зарядка перестала работать? Не выбрасывайте, принесите. Посмотрим и починим.</p>
+        <div>
+          <h3 class="text-lg md:text-xl font-medium text-text">Зарядные устройства</h3>
+          <p class="mt-2 text-secondary">Зарядка для телефона или ноутбука перестала работать? Не выбрасывайте — принесите, посмотрим и починим.</p>
+        </div>
       </div>
+      <span class="text-sm font-medium text-accent-text pl-9">Подробнее о зарядке →</span>
     </a>
-    <a href="/zamena-akkumulyatora/" class="group rounded-box glass p-7 flex gap-5 items-start hover:bg-[var(--glass-hover)]">
-      <svg class="size-10 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+    <a href="/zamena-akkumulyatora/" class="card p-6 flex flex-col justify-between gap-4 hover:bg-raised transition-colors">
+      <div class="flex items-start gap-4">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted mt-1 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M16 7h1a2 2 0 0 1 2 2v.5a.5 .5 0 0 0 .5 .5a.5 .5 0 0 1 .5 .5v3a.5 .5 0 0 1 -.5 .5a.5 .5 0 0 0 -.5 .5v.5a2 2 0 0 1 -2 2h-2" />
   <path d="M8 7h-2a2 2 0 0 0 -2 2v6a2 2 0 0 0 2 2h1" />
   <path d="M12 8l-2 4h3l-2 4" />
 </svg>
-      <div>
-        <h3 class="text-xl md:text-2xl font-bold">Аккумуляторы для телефонов</h3>
-        <p class="mt-2 text-muted">Есть в наличии на большинство моделей, включая старые.</p>
+        <div>
+          <h3 class="text-lg md:text-xl font-medium text-text">Аккумуляторы на старые модели</h3>
+          <p class="mt-2 text-secondary">Есть в наличии на большинство телефонов, включая модели, которые давно сняты с продажи.</p>
+        </div>
       </div>
+      <span class="text-sm font-medium text-accent-text pl-9">Подобрать аккумулятор →</span>
     </a>
   </div>
 </section>
 
-
-
-<section class="wrap py-6 md:py-10" aria-labelledby="price-title">
-  <div class="glass rounded-[28px] px-6 py-10 md:p-12 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
-    <div class="max-md:text-center">
-      <h2 id="price-title" class="h2">Сколько стоит ремонт?</h2>
-      <p class="mt-3 text-lg text-muted max-w-[46ch] max-md:mx-auto">Точную цену скажем по фото в WhatsApp. Пришлите снимок поломки и модель телефона.</p>
-    </div>
-    <a href="https://wa.me/79616004440" class="btn btn-wa md:shrink-0" target="_blank" rel="noopener"><svg class="size-6 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+<section id="stoimost" class="wrap py-8 md:py-12" aria-labelledby="price-title">
+  <div class="card p-6 md:p-10">
+    <div class="grid gap-8 lg:grid-cols-[1.25fr_0.95fr] lg:items-start">
+      <div>
+        <h2 id="price-title" class="h2">Сколько стоит ремонт?</h2>
+        <p class="mt-3 text-secondary max-w-[50ch]">Выберите поломку — соберём готовое сообщение для мастера в&nbsp;WhatsApp без лишних форм и регистрации.</p>
+        <div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Выберите поломку" data-inquiry-chips>
+          <button type="button" class="chip-btn" aria-pressed="true"
+            data-tip="Сфотографируйте экран при дневном свете и допишите модель телефона — назовём стоимость и наличие дисплея."
+            data-msg="Здравствуйте! Нужна замена экрана или стекла. Модель телефона: ">Экран или стекло</button>
+          <button type="button" class="chip-btn" aria-pressed="false"
+            data-tip="Напишите модель телефона (можно фото наклейки под крышкой для кнопочных) — скажем, есть ли аккумулятор в наличии."
+            data-msg="Здравствуйте! Нужна замена аккумулятора. Модель телефона: ">Аккумулятор</button>
+          <button type="button" class="chip-btn" aria-pressed="false"
+            data-tip="Напишите модель и как ведёт себя зарядка (отходит кабель, не реагирует вообще, сломан блок питания) — подскажем причину и цену."
+            data-msg="Здравствуйте! Телефон не заряжается. Модель: ">Не заряжается</button>
+          <button type="button" class="chip-btn" aria-pressed="false"
+            data-tip="Восстанавливаем доступ только владельцу: понадобятся паспорт и коробка или чек. Назовите модель — скажем, сохранятся ли данные."
+            data-msg="Здравствуйте! Забыл пароль от своего телефона (документы есть). Модель: ">Забыли пароль</button>
+          <button type="button" class="chip-btn" aria-pressed="false"
+            data-tip="Чиним кнопочные телефоны, ноутбуки, планшеты и зарядные устройства. Напишите модель и что случилось — ответим, возьмёмся ли."
+            data-msg="Здравствуйте! Подскажите по ремонту (кнопочный телефон / зарядка / ноутбук). Модель и проблема: ">Кнопочный, зарядка, ноутбук</button>
+        </div>
+      </div>
+      <div class="rounded-[12px] bg-bg border border-edge p-5">
+        <p class="text-xs font-medium text-muted">Подсказка перед обращением</p>
+        <p class="mt-2 text-sm text-secondary" data-inquiry-tip>Сфотографируйте экран при дневном свете и допишите модель телефона — назовём стоимость и наличие дисплея.</p>
+        <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+          <a href="https://wa.me/79616004440?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D1%81%D1%82%D0%B5%D0%BA%D0%BB%D0%B0.%20%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0%3A%20" class="btn btn-call" target="_blank" rel="noopener noreferrer" data-inquiry-wa><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
   <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
-</svg><span>Написать в WhatsApp</span></a>
+</svg><span>Открыть WhatsApp с текстом</span></a>
+          <a href="tel:+79616004440" class="btn btn-wa"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+</svg><span>Позвонить</span></a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
+<script>
+// 2-кликовый конструктор сообщения для WhatsApp (без форм и сбора ПДн)
+(function () {
+  var wrap = document.querySelector('[data-inquiry-chips]');
+  var tip = document.querySelector('[data-inquiry-tip]');
+  var link = document.querySelector('[data-inquiry-wa]');
+  if (!wrap || !tip || !link) return;
+  var base = link.href.split('?')[0];
+  var buttons = wrap.querySelectorAll('button[data-msg]');
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      tip.textContent = btn.dataset.tip;
+      link.href = base + '?text=' + encodeURIComponent(btn.dataset.msg);
+    });
+  });
+})();
+</script>
 
-<section class="wrap py-12 md:py-16 grid gap-8 md:grid-cols-[1fr_1.3fr] md:items-center" aria-labelledby="pass-title">
-  <div class="md:order-2 max-md:text-center">
+<section class="wrap py-12 md:py-16 grid gap-8 md:grid-cols-[0.95fr_1.25fr] md:items-center" aria-labelledby="pass-title">
+  <div class="md:order-2">
     <h2 id="pass-title" class="h2">Забыли пароль или графический ключ?</h2>
-    <p class="mt-4 text-lg">Восстановим доступ к вашему телефону и постараемся сохранить фото, контакты и переписку.</p>
-    <p class="mt-3 text-muted">Только владельцу: возьмите паспорт и коробку от телефона или чек. Если сохранить данные нельзя, скажем до начала работы.</p>
-    <a href="/zabyli-parol/" class="link-arrow mt-6">Как это проходит <svg class="size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+    <p class="mt-4 text-secondary">Восстановим доступ к вашему телефону и постараемся сохранить фото, контакты и переписку.</p>
+    <p class="mt-3 text-secondary">Работаем только с владельцем: возьмите паспорт и коробку от телефона или чек. Если сохранить данные нельзя, честно скажем до начала работы.</p>
+    <div class="mt-5 flex flex-wrap gap-x-6 gap-y-2">
+      <a href="/zabyli-parol/" class="link-arrow">Как проходит восстановление <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M5 12l14 0" />
   <path d="M13 18l6 -6" />
   <path d="M13 6l6 6" />
 </svg></a>
+      <a href="/sovety/zabyl-parol-telefona/" class="link-quiet">Что проверить самому до сброса</a>
+    </div>
   </div>
-  <div class="rounded-box glass p-6 md:p-8 md:order-1">
-    <p class="font-bold text-lg">Что взять с собой</p>
-    <ul class="mt-5 grid gap-5">
-      <li class="flex gap-4 items-center"><svg class="size-9 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <div class="card p-6 md:p-8 md:order-1">
+    <p class="font-medium text-text">Что взять с собой</p>
+    <ul class="mt-5 grid gap-4 text-secondary">
+      <li class="flex gap-3 items-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v10a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -10" />
   <path d="M7 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
@@ -633,33 +584,11 @@ if (document.documentElement.classList.contains('p3d')) {
   <path d="M15 12l2 0" />
   <path d="M7 16l10 0" />
 </svg><span>Паспорт</span></li>
-      <li class="flex gap-4 items-center"><svg class="size-9 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+      <li class="flex gap-3 items-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2m4 -14h6m-6 4h6m-2 4h2" />
 </svg><span>Коробку от телефона или чек</span></li>
-      <li class="flex gap-4 items-center"><svg class="size-9 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+      <li class="flex gap-3 items-center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M6 5a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-14" />
   <path d="M11 4h2" />
@@ -669,17 +598,61 @@ if (document.documentElement.classList.contains('p3d')) {
   </div>
 </section>
 
+<section class="wrap py-12 md:py-16" aria-labelledby="guides-title">
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <div>
+      <h2 id="guides-title" class="h2">Памятки до и после визита</h2>
+      <p class="mt-2 text-secondary max-w-[54ch]">Короткие инструкции, чтобы не навредить телефону до мастерской и проверить его при выдаче.</p>
+    </div>
+    <a href="/sovety/" class="link-arrow">Все памятки <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 12l14 0" />
+  <path d="M13 18l6 -6" />
+  <path d="M13 6l6 6" />
+</svg></a>
+  </div>
+  <div class="mt-8"><ul class="grid gap-4 md:grid-cols-2"><li><a href="/sovety/telefon-ne-vklyuchaetsya/" class="article-card group">
+  <span class="flex items-center justify-between gap-3 text-xs text-muted">
+    <span class="font-mono tabular-nums">01</span>
+    <span class="font-medium">До визита</span>
+  </span>
+  <span class="block mt-3 text-lg md:text-xl font-semibold text-text group-hover:text-accent-text transition-colors">Телефон не включается: что проверить до мастерской</span>
+  <span class="block mt-2 text-sm md:text-base text-secondary">Телефон не включается? Пять простых проверок до визита в мастерскую: зарядка, принудительная перезагрузка, разъём, перегрев и когда лучше сразу к мастеру.</span>
+</a></li><li><a href="/sovety/telefon-upal-v-vodu/" class="article-card group">
+  <span class="flex items-center justify-between gap-3 text-xs text-muted">
+    <span class="font-mono tabular-nums">02</span>
+    <span class="font-medium">До визита</span>
+  </span>
+  <span class="block mt-3 text-lg md:text-xl font-semibold text-text group-hover:text-accent-text transition-colors">Телефон упал в воду: что делать сразу</span>
+  <span class="block mt-2 text-sm md:text-base text-secondary">Телефон упал в воду: порядок действий по инструкциям Apple, Samsung и&nbsp;Google. Когда можно заряжать, почему не помогает рис и когда нести в мастерскую.</span>
+</a></li><li><a href="/sovety/zabyl-parol-telefona/" class="article-card group">
+  <span class="flex items-center justify-between gap-3 text-xs text-muted">
+    <span class="font-mono tabular-nums">03</span>
+    <span class="font-medium">До визита</span>
+  </span>
+  <span class="block mt-3 text-lg md:text-xl font-semibold text-text group-hover:text-accent-text transition-colors">Забыли пароль или графический ключ: что проверить до сброса</span>
+  <span class="block mt-2 text-sm md:text-base text-secondary">Забыли ПИН-код, пароль или графический ключ? Когда поможет старый код, как сбросить Android и&nbsp;iPhone по справке производителей и что будет с фото и контактами.</span>
+</a></li><li><a href="/sovety/posle-remonta/" class="article-card group">
+  <span class="flex items-center justify-between gap-3 text-xs text-muted">
+    <span class="font-mono tabular-nums">04</span>
+    <span class="font-medium">После ремонта</span>
+  </span>
+  <span class="block mt-3 text-lg md:text-xl font-semibold text-text group-hover:text-accent-text transition-colors">Памятка после ремонта и проверка при выдаче</span>
+  <span class="block mt-2 text-sm md:text-base text-secondary">Чек-лист проверки телефона при получении в&nbsp;«Мастер НОВА», советы по уходу после замены экрана, аккумулятора и влаги, электронная визитка мастера и отзывы в&nbsp;Липецке.</span>
+</a></li></ul></div>
+</section>
+
 <section id="kak-nayti" class="wrap py-12 md:py-16" aria-labelledby="find-title">
   <h2 id="find-title" class="h2">Как нас найти</h2>
-  <div class="mt-10 grid gap-10 md:grid-cols-[1.2fr_1fr] md:items-start">
-    <figure class="rounded-box glass p-3 md:p-4">
-      <!-- Схема по образцу, одобренному братом 01.05.2026 (сообщение 237315): координаты взяты с той картинки -->
-      <svg viewBox="360 95 830 830" class="w-full h-auto rounded-[10px]" role="img" aria-labelledby="map-t" aria-describedby="map-d">
+  <div class="mt-8 grid gap-8 md:grid-cols-[1.15fr_1fr] md:items-start">
+    <figure class="card p-2">
+      <!-- Схема по образцу, одобренному братом 01.05.2026: адаптирована под светлую и тёмную темы -->
+      <svg id="map-svg" viewBox="360 95 830 830" class="w-full h-auto rounded-[8px]" role="img" aria-labelledby="map-t" aria-describedby="map-d">
         <title id="map-t">Схема: как пройти в «Мастер НОВА»</title>
         <desc id="map-d">ТЦ «Меркурий» — длинное здание у площади Победы, между улицами Советской и Первомайской. Через улицу Советскую напротив — «ДеБАССУСС» и «Медтехника». У здания три входа со стороны площади. Нужен крайний, ближний к улице Советской, от него сразу вниз на цокольный этаж. Центральный вход — не тот.</desc>
-        <rect x="360" y="95" width="830" height="830" fill="#f3f1ec"/>
+        <rect x="360" y="95" width="830" height="830" fill="var(--map-bg)"/>
         <!-- кварталы -->
-        <g fill="#e4dfd3">
+        <g fill="var(--map-block)">
           <rect x="570" y="110" width="200" height="72" rx="4"/>
           <rect x="905" y="110" width="285" height="92" rx="4"/>
           <rect x="965" y="350" width="60" height="350" rx="4"/>
@@ -688,7 +661,7 @@ if (document.documentElement.classList.contains('p3d')) {
           <rect x="1070" y="795" width="120" height="50" rx="4"/>
         </g>
         <!-- улицы -->
-        <g fill="none" stroke="#c9d0d9" stroke-linecap="round">
+        <g fill="none" stroke="var(--map-road)" stroke-linecap="round">
           <line x1="425" y1="80" x2="430" y2="235" stroke-width="30"/>
           <line x1="856" y1="80" x2="857" y2="290" stroke-width="30"/>
           <line x1="880" y1="372" x2="882" y2="752" stroke-width="22"/>
@@ -699,80 +672,58 @@ if (document.documentElement.classList.contains('p3d')) {
           <line x1="650" y1="770" x2="1210" y2="748" stroke-width="44"/>
           <rect x="378" y="233" width="264" height="674" rx="132" stroke-width="36"/>
         </g>
-        <g fill="#3b4552" font-size="30" font-weight="600" dominant-baseline="central" text-anchor="middle">
+        <g fill="var(--map-label)" font-size="30" font-weight="600" dominant-baseline="central" text-anchor="middle">
           <text x="1010" y="287" transform="rotate(-3 1010 287)">ул. Советская</text>
           <text x="1010" y="758" transform="rotate(-2.3 1010 758)">ул. Первомайская</text>
           <text x="856" y="190" font-size="24" transform="rotate(90 856 190)">ул. Крайняя</text>
         </g>
         <!-- площадь -->
-        <rect x="395" y="250" width="230" height="640" rx="115" fill="#bfe5cc"/>
-        <g fill="#2f6b47" font-size="32" font-weight="700" text-anchor="middle">
+        <rect x="395" y="250" width="230" height="640" rx="115" fill="var(--map-park)"/>
+        <g fill="var(--map-park-text)" font-size="32" font-weight="600" text-anchor="middle">
           <text x="510" y="650">площадь</text>
           <text x="510" y="688">Победы</text>
         </g>
         <!-- ориентиры напротив, через Советскую -->
-        <g fill="#8a1c2b" font-size="36" font-weight="800" text-anchor="middle" dominant-baseline="central">
-          <text x="670" y="146" font-size="34">ДеБАССУСС</text>
+        <g fill="var(--map-landmark)" font-size="34" font-weight="600" text-anchor="middle" dominant-baseline="central">
+          <text x="670" y="146" font-size="32">ДеБАССУСС</text>
           <text x="1047" y="156">Медтехника</text>
         </g>
         <!-- Меркурий: подпись сверху вниз, синим, как на самом здании -->
-        <rect x="722" y="362" width="108" height="336" rx="6" fill="#1d4a8a"/>
-        <text x="776" y="404" fill="#fff" font-size="40" font-weight="800" text-anchor="middle">
+        <rect x="722" y="362" width="108" height="336" rx="6" fill="var(--map-building)"/>
+        <text x="776" y="404" fill="#fff" font-size="38" font-weight="600" text-anchor="middle">
           <tspan x="776">М</tspan><tspan x="776" dy="40">Е</tspan><tspan x="776" dy="40">Р</tspan><tspan x="776" dy="40">К</tspan><tspan x="776" dy="40">У</tspan><tspan x="776" dy="40">Р</tspan><tspan x="776" dy="40">И</tspan><tspan x="776" dy="40">Й</tspan>
         </text>
         <!-- три входа со стороны площади: нужный жёлтый, центральный зачёркнут -->
-        <rect x="704" y="384" width="22" height="40" rx="3" fill="#f6d43c" stroke="#0f1216" stroke-width="3"/>
+        <rect x="704" y="384" width="22" height="40" rx="3" fill="#f6d43c" stroke="#1b1917" stroke-width="3"/>
         <rect x="704" y="510" width="22" height="40" rx="3" fill="#8a94a3"/>
-        <path d="M699 515l32 30M731 515l-32 30" stroke="#e04a3a" stroke-width="6" stroke-linecap="round"/>
+        <path d="M699 515l32 30M731 515l-32 30" stroke="var(--map-arrow)" stroke-width="6" stroke-linecap="round"/>
         <rect x="704" y="636" width="22" height="40" rx="3" fill="#8a94a3"/>
-        <text x="690" y="530" fill="#b3261e" font-size="26" font-weight="700" text-anchor="end" dominant-baseline="central">не сюда</text>
+        <text x="690" y="530" fill="var(--map-no-text)" font-size="26" font-weight="600" text-anchor="end" dominant-baseline="central">не сюда</text>
         <!-- стрелка и подпись нужного входа -->
-        <line x1="560" y1="404" x2="680" y2="404" stroke="#e04a3a" stroke-width="10" stroke-linecap="round"/>
-        <path d="M700 404l-26-17v34z" fill="#e04a3a"/>
-        <rect x="395" y="296" width="300" height="64" rx="32" fill="#0f1216"/>
-        <text x="545" y="328" fill="#f6d43c" font-size="36" font-weight="800" text-anchor="middle" dominant-baseline="central">Вход здесь</text>
-        <text x="545" y="458" fill="#0f1216" font-size="28" font-weight="700" text-anchor="middle">и сразу вниз</text>
+        <line x1="560" y1="404" x2="680" y2="404" stroke="var(--map-arrow)" stroke-width="10" stroke-linecap="round"/>
+        <path d="M700 404l-26-17v34z" fill="var(--map-arrow)"/>
+        <rect x="395" y="296" width="300" height="64" rx="32" fill="var(--map-entry-box)"/>
+        <text x="545" y="328" fill="var(--map-entry-text)" font-size="34" font-weight="600" text-anchor="middle" dominant-baseline="central">Вход здесь</text>
+        <text x="545" y="458" fill="var(--map-note-text)" font-size="28" font-weight="600" text-anchor="middle">и сразу вниз</text>
       </svg>
-      <figcaption class="sr-only">Схема входа в ТЦ «Меркурий»</figcaption>
+      <figcaption class="sr-only">Схема входа в ТЦ&nbsp;«Меркурий»</figcaption>
     </figure>
     <div>
       <ol class="grid gap-5">
-        <li class="flex gap-4"><span class="step-num">1</span><span>ТЦ «Меркурий», площадь Победы, 1. Длинное здание вдоль площади, напротив через ул. Советскую — «Медтехника».</span></li>
-        <li class="flex gap-4"><span class="step-num">2</span><span>Заходите через <b>крайний вход со стороны ул. Советской</b>. Через центральный не идите.</span></li>
-        <li class="flex gap-4"><span class="step-num">3</span><span>Сразу спускайтесь вниз, на цокольный этаж. Есть пандус.</span></li>
+        <li class="flex gap-4 items-start"><span class="step-tag mt-0.5">01</span><span class="text-secondary"><strong class="font-medium text-text">ТЦ&nbsp;«Меркурий», площадь&nbsp;Победы,&nbsp;1.</strong> Длинное здание вдоль площади, напротив через ул.&nbsp;Советскую — «Медтехника».</span></li>
+        <li class="flex gap-4 items-start"><span class="step-tag mt-0.5">02</span><span class="text-secondary">Заходите через <strong class="font-medium text-text">крайний вход со стороны ул.&nbsp;Советской</strong>. Через центральный не идите.</span></li>
+        <li class="flex gap-4 items-start"><span class="step-tag mt-0.5">03</span><span class="text-secondary">Сразу спускайтесь вниз, на цокольный этаж. Есть пандус.</span></li>
       </ol>
-      <div class="mt-8 rounded-box glass p-5 max-w-80">
-        <p class="font-bold mb-2 flex items-center gap-2"><svg class="size-5 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+      <div class="mt-8 card p-5 max-w-80">
+        <p class="font-medium text-text mb-3 flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
   <path d="M12 7v5l3 3" />
 </svg>Часы работы</p>
-        <dl class="grid gap-1"><div class="flex justify-between gap-4"><dt>Пн-Пт</dt><dd class="tabular-nums">с 9:00 до 18:00</dd></div><div class="flex justify-between gap-4"><dt>Сб, Вс</dt><dd class="tabular-nums">с 10:00 до 14:00</dd></div></dl>
+        <dl class="grid gap-1.5 text-secondary"><div class="flex justify-between gap-4"><dt class="whitespace-nowrap">Пн–Пт</dt><dd class="font-mono tabular-nums whitespace-nowrap">с&nbsp;09:00 до&nbsp;18:00</dd></div><div class="flex justify-between gap-4"><dt class="whitespace-nowrap">Сб–Вс</dt><dd class="font-mono tabular-nums whitespace-nowrap">с&nbsp;10:00 до&nbsp;14:00</dd></div></dl>
       </div>
-      <div class="mt-6 flex flex-wrap gap-x-6 gap-y-3">
-        <a href="https://yandex.ru/maps/org/master_nova/114632558328/" class="link-arrow" target="_blank" rel="noopener"><svg class="size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+      <div class="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+        <a href="https://yandex.ru/maps/org/master_nova/114632558328/" class="link-arrow" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M12 18.5l-3 -1.5l-6 3v-13l6 -3l6 3l6 -3v7.5" />
   <path d="M9 4v13" />
@@ -780,18 +731,7 @@ if (document.documentElement.classList.contains('p3d')) {
   <path d="M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879" />
   <path d="M19 18v.01" />
 </svg>Яндекс Карты</a>
-        <a href="https://2gis.ru/lipetsk/firm/7881827628881690" class="link-arrow" target="_blank" rel="noopener"><svg class="size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+        <a href="https://2gis.ru/lipetsk/firm/7881827628881690" class="link-arrow" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M12 18.5l-3 -1.5l-6 3v-13l6 -3l6 3l6 -3v7.5" />
   <path d="M9 4v13" />
@@ -799,23 +739,21 @@ if (document.documentElement.classList.contains('p3d')) {
   <path d="M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879" />
   <path d="M19 18v.01" />
 </svg>2ГИС</a>
+        <a href="/masternova.vcf" download="masternova.vcf" class="link-quiet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M20 6v12a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2" />
+  <path d="M10 16h6" />
+  <path d="M11 11a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M4 8h3" />
+  <path d="M4 12h3" />
+  <path d="M4 16h3" />
+</svg>Сохранить контакт</a>
       </div>
     </div>
   </div>
-  <div class="mt-10 rounded-box glass overflow-hidden">
-    <button type="button" class="w-full grid place-items-center gap-1 px-5 py-8 text-center hover:bg-[var(--glass-hover)]" data-live-map="https://yandex.ru/map-widget/v1/?oid=114632558328&amp;ol=biz&amp;z=17">
-      <span class="inline-flex items-center gap-2 text-lg font-bold"><svg class="size-6 text-accent-text shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <div class="mt-8 card overflow-hidden">
+    <button type="button" class="w-full grid place-items-center gap-1 px-5 py-8 text-center cursor-pointer hover:bg-raised transition-colors" data-live-map="https://yandex.ru/map-widget/v1/?oid=114632558328&amp;ol=biz&amp;z=17">
+      <span class="inline-flex items-center gap-2 text-base font-medium text-text"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M12 18.5l-3 -1.5l-6 3v-13l6 -3l6 3l6 -3v7.5" />
   <path d="M9 4v13" />
@@ -823,11 +761,11 @@ if (document.documentElement.classList.contains('p3d')) {
   <path d="M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879" />
   <path d="M19 18v.01" />
 </svg>Показать живую карту</span>
-      <span class="text-sm text-muted">Загрузится с Яндекс Карт</span>
+      <span class="text-sm text-muted">Загрузится с&nbsp;Яндекс Карт по нажатию</span>
     </button>
   </div>
   <script>
-  // Карта Яндекса грузится только по нажатию: при открытии страницы нет чужих скриптов и cookies
+  // Карта Яндекса грузится только по нажатию: при открытии страницы нет чужих скриптов и куки
   document.querySelector('[data-live-map]').addEventListener('click', function () {
     var f = document.createElement('iframe');
     f.src = this.dataset.liveMap;
@@ -840,148 +778,82 @@ if (document.documentElement.classList.contains('p3d')) {
 </section>
 
 <section class="wrap py-12 md:py-16" aria-labelledby="faq-title">
-  <h2 id="faq-title" class="h2">Вопросы и ответы</h2>
+  <h2 id="faq-title" class="h2-left">Вопросы и ответы</h2>
   <div class="mt-8 max-w-3xl divide-y divide-edge border-y border-edge"><details class="faq group">
-  <summary><span>Почему 88 минут, а не полтора часа?</span><svg class="size-6 text-muted transition-transform group-open:rotate-180 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <summary><span>Почему 88&nbsp;минут, а не полтора часа?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted transition-transform duration-150 group-open:rotate-180 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M6 9l6 6l6 -6" />
 </svg></summary>
-  <div class="faq-a">Потому что на две минуты быстрее. А если серьёзно, это срок, за который мы стараемся успеть, когда нужная деталь есть в наличии. Если деталь надо заказать, скажем срок сразу.</div>
+  <div class="faq-a">Потому что на две минуты быстрее. А если серьёзно, это ориентир срока, за который мы стараемся успеть, когда нужная деталь есть в наличии. Если деталь надо заказать, скажем срок сразу.</div>
 </details><details class="faq group">
-  <summary><span>Сколько стоит ремонт?</span><svg class="size-6 text-muted transition-transform group-open:rotate-180 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <summary><span>Сколько стоит ремонт?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted transition-transform duration-150 group-open:rotate-180 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M6 9l6 6l6 -6" />
 </svg></summary>
-  <div class="faq-a">Зависит от модели и поломки. Пришлите фото и модель телефона в <a href="https://wa.me/79616004440">WhatsApp</a> на номер 8 961 600-44-40, и мы назовём цену.</div>
+  <div class="faq-a">Зависит от модели и поломки. Выберите поломку в подсказке выше или пришлите фото и модель в <a href="https://wa.me/79616004440" target="_blank" rel="noopener noreferrer">WhatsApp</a> на номер 8&nbsp;961&nbsp;600-44-40 — назовём цену.</div>
 </details><details class="faq group">
-  <summary><span>Чините кнопочные телефоны?</span><svg class="size-6 text-muted transition-transform group-open:rotate-180 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <summary><span>Чините кнопочные телефоны?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted transition-transform duration-150 group-open:rotate-180 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M6 9l6 6l6 -6" />
 </svg></summary>
   <div class="faq-a">Да. Чиним кнопочные телефоны и меняем в них аккумуляторы. Старый телефон не спешите выбрасывать.</div>
 </details><details class="faq group">
-  <summary><span>Разблокируете чужой или найденный телефон?</span><svg class="size-6 text-muted transition-transform group-open:rotate-180 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <summary><span>Разблокируете чужой или найденный телефон?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted transition-transform duration-150 group-open:rotate-180 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M6 9l6 6l6 -6" />
 </svg></summary>
-  <div class="faq-a">Нет. Восстанавливаем доступ только владельцу, с документом и подтверждением, что телефон ваш. Найденный телефон лучше отнести в полицию.</div>
+  <div class="faq-a">Нет. Восстанавливаем доступ только владельцу, с паспортом и подтверждением, что телефон ваш. Найденный телефон лучше отнести в полицию.</div>
 </details><details class="faq group">
-  <summary><span>Как вас найти в «Меркурии»?</span><svg class="size-6 text-muted transition-transform group-open:rotate-180 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <summary><span>Как вас найти в&nbsp;«Меркурии»?</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 text-muted transition-transform duration-150 group-open:rotate-180 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M6 9l6 6l6 -6" />
 </svg></summary>
-  <div class="faq-a">Заходите через крайний вход со стороны ул. Советской и сразу спускайтесь вниз, на цокольный этаж. Через центральный вход не идите. Есть пандус.</div>
+  <div class="faq-a">Заходите через крайний вход со стороны ул.&nbsp;Советской и сразу спускайтесь вниз, на цокольный этаж. Через центральный вход не идите. Есть пандус.</div>
 </details></div>
 </section>
 </main>
 
-<footer class="border-t border-edge mt-6 pb-28 md:pb-10">
-  <div class="wrap grid gap-10 py-12 md:grid-cols-3 max-md:text-center">
+<footer class="border-t border-edge mt-12 pb-28 md:pb-12">
+  <div class="wrap grid gap-8 py-12 md:grid-cols-3">
     <div>
       <p class="logo"><span class="sr-only">Мастер НОВА</span><span aria-hidden="true">Мастер НОВ<svg class="logo-a" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6 21.9 21.6H2.1Z" fill="none" stroke="currentColor" stroke-width="3.9" stroke-linejoin="round"/><path d="M7.3 15.5c1.6-2.2 3.2-3.2 4.7-3.2s3.1 1 4.7 3.2c-1.6 2.2-3.2 3.2-4.7 3.2s-3.1-1-4.7-3.2Z" fill="none" stroke="var(--accent-text)" stroke-width="1.6"/><circle cx="12" cy="15.5" r="1.6" fill="var(--accent-text)"/></svg></span></p>
-      <p class="mt-3 text-muted">Ремонт телефонов, планшетов, ноутбуков и зарядок в Липецке.</p>
-    </div>
-    <div>
-      <p class="font-semibold">Адрес</p>
-      <address class="not-italic mt-2 text-muted">398001, Липецк, площадь Победы, 1<br>ТЦ «Меркурий», цокольный этаж<br>Вход крайний, со стороны ул. Советской</address>
-      <p class="mt-3 flex flex-wrap gap-x-5 gap-y-2 max-md:justify-center">
-        <a href="https://yandex.ru/maps/org/master_nova/114632558328/" class="link-arrow" target="_blank" rel="noopener">Яндекс Карты</a>
-        <a href="https://2gis.ru/lipetsk/firm/7881827628881690" class="link-arrow" target="_blank" rel="noopener">2ГИС</a>
+      <p class="mt-3 text-secondary max-w-[34ch]">Ремонт телефонов, планшетов, ноутбуков и зарядок в&nbsp;Липецке.</p>
+      <p class="mt-4">
+        <a href="/masternova.vcf" download="masternova.vcf" class="link-quiet"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M20 6v12a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2" />
+  <path d="M10 16h6" />
+  <path d="M11 11a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M4 8h3" />
+  <path d="M4 12h3" />
+  <path d="M4 16h3" />
+</svg>Сохранить мастера в контакты</a>
       </p>
     </div>
     <div>
-      <p class="font-semibold">Часы работы</p>
-      <dl class="mt-2 text-muted max-w-64 grid gap-1 max-md:mx-auto"><div class="flex justify-between gap-4"><dt>Пн-Пт</dt><dd class="tabular-nums">с 9:00 до 18:00</dd></div><div class="flex justify-between gap-4"><dt>Сб, Вс</dt><dd class="tabular-nums">с 10:00 до 14:00</dd></div></dl>
-      <p class="mt-4"><a href="tel:+79616004440" class="font-mono text-2xl font-bold tabular-nums text-accent-text hover:text-text">8 961 600-44-40</a></p>
+      <p class="text-sm font-medium text-text">Адрес</p>
+      <address class="not-italic mt-2 text-secondary">398001, Липецк, площадь&nbsp;Победы,&nbsp;1<br>ТЦ&nbsp;«Меркурий», цокольный этаж<br>Вход — крайний вход со стороны ул.&nbsp;Советской, сразу вниз</address>
+      <p class="mt-3 flex flex-wrap gap-x-6 gap-y-1">
+        <a href="https://yandex.ru/maps/org/master_nova/114632558328/" class="link-arrow" target="_blank" rel="noopener noreferrer">Яндекс Карты</a>
+        <a href="https://2gis.ru/lipetsk/firm/7881827628881690" class="link-arrow" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </p>
+    </div>
+    <div>
+      <p class="text-sm font-medium text-text">Часы работы</p>
+      <dl class="mt-2 text-secondary max-w-64 grid gap-1"><div class="flex justify-between gap-4"><dt class="whitespace-nowrap">Пн–Пт</dt><dd class="font-mono tabular-nums whitespace-nowrap">с&nbsp;09:00 до&nbsp;18:00</dd></div><div class="flex justify-between gap-4"><dt class="whitespace-nowrap">Сб–Вс</dt><dd class="font-mono tabular-nums whitespace-nowrap">с&nbsp;10:00 до&nbsp;14:00</dd></div></dl>
+      <p class="mt-4"><a href="tel:+79616004440" class="inline-flex items-center min-h-11 font-mono text-xl font-medium tabular-nums text-accent-text hover:text-text whitespace-nowrap">8&nbsp;961&nbsp;600-44-40</a></p>
     </div>
   </div>
-  <p class="wrap text-sm text-muted max-md:text-center">Сайт использует cookies Яндекс Метрики для анализа посещаемости.</p>
+  <p class="wrap text-sm text-muted">Сайт использует файлы куки Яндекс Метрики для анализа посещаемости.</p>
 </footer>
 
 <div class="fixed inset-x-0 bottom-0 z-40 p-2 md:hidden" role="region" aria-label="Связаться">
-  <div class="glass-blur rounded-[20px] grid grid-cols-2 gap-2 p-2">
-    <a href="tel:+79616004440" class="btn btn-call !min-h-12 !shadow-none"><svg class="size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+  <div class="mobile-dock grid grid-cols-2 gap-2 p-2">
+    <a href="tel:+79616004440" class="btn btn-call !min-h-11 !rounded-[8px]"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
 </svg><span>Позвонить</span></a>
-    <a href="https://wa.me/79616004440" class="btn btn-wa !min-h-12" target="_blank" rel="noopener"><svg class="size-5 shrink-0" aria-hidden="true" focusable="false"
-  xmlns="http://www.w3.org/2000/svg"
- 
- 
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
- 
->
+    <a href="https://wa.me/79616004440?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D1%83%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0%3A%20" class="btn btn-wa !min-h-11 !rounded-[8px]" target="_blank" rel="noopener noreferrer"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" stroke-width="1.75" aria-hidden="true" focusable="false">
   <path stroke="none" d="M0 0h24v24H0z" fill="none" />
   <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
   <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
@@ -990,7 +862,7 @@ if (document.documentElement.classList.contains('p3d')) {
 </div>
 
 <script>
-// Переключатель темы: выбор запоминаем, дальше он важнее настройки устройства
+// Переключатель темы
 (function () {
   var b = document.querySelector('[data-theme-toggle]'); if (!b || !window.applyTheme) return;
   applyTheme(document.documentElement.getAttribute('data-theme'));
@@ -1000,25 +872,42 @@ if (document.documentElement.classList.contains('p3d')) {
     try { localStorage.setItem('theme', t); } catch (e) {}
   });
 })();
-// Цели Метрики: один обработчик на все ссылки, распознаём по href
+// Закрытие мобильного меню по Escape, клику снаружи и выбору ссылки
 (function () {
-  function goal(id) { if (typeof ym === 'function') ym(window.YM_ID, 'reachGoal', id); }
+  var m = document.querySelector('[data-mobile-menu]'); if (!m) return;
+  document.addEventListener('click', function (e) {
+    if (m.open && !m.contains(e.target)) m.open = false;
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && m.open) m.open = false;
+  });
+  m.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { m.open = false; });
+  });
+})();
+// Цели Метрики: один обработчик на все ссылки (очередь window.ym готова сразу)
+(function () {
+  function goal(id) { if (typeof ym === 'function' && window.YM_ID) ym(window.YM_ID, 'reachGoal', id); }
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href]'); if (!a) return;
     var h = a.getAttribute('href') || '';
     if (h.indexOf('tel:') === 0) { goal('click_phone'); return; }
+    if (h.indexOf('wa.me/?') !== -1) { goal('click_share'); return; }
     if (h.indexOf('wa.me/') !== -1) { goal('click_whatsapp'); goal('click_messenger_any'); return; }
+    if (h.indexOf('masternova.vcf') !== -1) { goal('click_vcard'); return; }
+    if (h.indexOf('add-review') !== -1 || h.indexOf('/tab/reviews') !== -1) { goal('click_review'); return; }
     if (h.indexOf('yandex.ru/maps') !== -1 || h.indexOf('2gis.ru') !== -1) { goal('click_route'); }
   });
 })();
 </script>
 <script>
 window.YM_ID=113524409;
-window.addEventListener('load',function(){setTimeout(function(){
-(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
-k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=113524409','ym');
+window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)};
+window.ym.l=1*new Date();
 ym(113524409,'init',{ssr:true,clickmap:true,trackLinks:true,accurateTrackBounce:true,referrer:document.referrer,url:location.href});
+window.addEventListener('load',function(){setTimeout(function(){
+var k=document.createElement('script'),a=document.getElementsByTagName('script')[0];
+k.async=1;k.src='https://mc.yandex.ru/metrika/tag.js?id=113524409';a.parentNode.insertBefore(k,a);
 },1500)});
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/113524409" style="position:absolute;left:-9999px" alt=""></div></noscript>
